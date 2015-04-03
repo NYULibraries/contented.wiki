@@ -12,6 +12,6 @@
 
 ## Persistent Linking and Searching
 
-## Aleph 
+## Aleph
 
 ## Primo
