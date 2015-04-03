@@ -40,3 +40,9 @@ http://wiki.library.nyu.edu/display/webdev/BobCat+Search+Linking
 ## Search This Site
 
 ## Apache Redirects
+
+## Common Stylesheets
+
+Where are all the stylesheets found [here](http://stage.library.nyu.edu:8000/css/common/) used across the Libraries?
+
+### The Arch
