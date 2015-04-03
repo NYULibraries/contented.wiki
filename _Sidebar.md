@@ -1,9 +1,9 @@
-[Home](Home)
+- [Home](Home)
 
-[Why SiteLeaf?](Why-Siteleaf?)
+- [Why SiteLeaf?](Why-Siteleaf?)
 
-[Project Outliers](Project Outliers)
+- [Project Outliers](Project Outliers)
 
-[Cloud Services](Cloud Services)
+- [Cloud Services](Cloud Services)
 
-[APIs](APIs)
+- [APIs](APIs)
