@@ -1,17 +1,105 @@
 # APIs
 
-## Rooms
+*[This is a work in progress]*
+
+# Table of Contents
+1. [Rooms](#Rooms)
+2. [Privileges Guide](#Privileges Guide)
+3. [Library Hours](#Library Hours)
+4. [LibGuides](#LibGuides)
+5. [BobCat Embeddable Search Snippets](#BobCat Embeddable Search Snippets)
+6. [BobCat Persistent Linking and Searching](#BobCat Persistent Linking and Searching)
+7. [Aleph](#Aleph)
+8. [Primo](#Primo)
+
+# Rooms
+
+The Room Reservation System provides a simple API for querying rooms and reservations (without personal info).
+
+Read the wiki for full documentation: https://github.com/NYULibraries/rooms/wiki/APIs
+
+### Example
+
+*GET one room's details:*
+
+```
+GET: https://rooms.library.nyu.edu/api/v1/rooms?pretty&rows=1
+
+[
+  {
+    "id": 2,
+    "sort_order": 1,
+    "title": "Bobst LL1-09A",
+    "description": "Bobst -- Lower Level 1, Northwest\r\n-White boards\r\n-LCD screen\r\n-Audio/video connection \r\n-Large table(s)\r\n-Power and wifi\r\n",
+    "type_of_room": "Grad Collaborative",
+    "size_of_room": "6 people",
+    "image_link": "http://farm3.static.flickr.com/2730/4158767970_5f2e3a1449_m.jpg",
+    "hours": {
+      "hours_start": {
+        "hour": "1",
+        "minute": "0",
+        "ampm": "am"
+      },
+      "hours_end": {
+        "hour": "1",
+        "minute": "0",
+        "ampm": "am"
+      }
+    },
+    "sort_size_of_room": 6,
+    "opens_at": " 1:00",
+    "closes_at": " 1:00",
+    "room_group": {
+      "title": "NY Graduate"
+    }
+  }
+]
+```
 
 ## Privileges Guide
 
-## Hours
+The Privileges Guide offers a standard Ruby on Rails RESTful JSON search and view API.
+
+You can search and query specific Library permissions based on Patron Status and Sublibrary.
+
+Read the wiki for full documentation: https://github.com/NYULibraries/privileges/wiki/API
+
+## Library Hours
+
+Documentation on using the LibCal API to display hours of various library locations coming soon.
 
 ## LibGuides
 
-## Embeddable Search Widgets
+Documentation on using the LibGuides API to display research guides and staff.
 
-## Persistent Linking and Searching
+## LibAnswers
+
+Documentation on using the LibAnswers API to display FAQs coming soon.
+
+## BobCat Embeddable Search Snippets
+
+Embeddable search box for integrated Bobcat, the Library main catalog. You can get a configurable tabbed search box in HTML, JS or as a Server-Side-Include by visiting the following utilitiy: http://web1.library.nyu.edu/bobcat/
+
+Read the wiki for more information: https://github.com/nyulibraries/bess/wiki
+
+## BobCat Persistent Linking and Searching
+
+**Internal Use Only**
+
+http://wiki.library.nyu.edu/display/webdev/BobCat+Persistent+Linking
+
+http://wiki.library.nyu.edu/display/webdev/BobCat+Search+Linking
 
 ## Aleph
 
+**IP-limited**
+
+https://github.com/scotdalton/exlibris-aleph
+https://github.com/nyulibraries/exlibris-nyu
+
 ## Primo
+
+**IP-limited**
+
+https://github.com/scotdalton/exlibris-primo
+https://github.com/nyulibraries/exlibris-nyu
