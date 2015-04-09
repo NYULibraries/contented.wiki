@@ -66,15 +66,15 @@ Read the wiki for full documentation: https://github.com/NYULibraries/privileges
 
 ## Library Hours
 
-Documentation on using the LibCal API to display hours of various library locations coming soon.
+*[Documentation on using the LibCal API to display hours of various library locations coming soon.]*
 
 ## LibGuides
 
-Documentation on using the LibGuides API to display research guides and staff.
+*[Documentation on using the LibGuides API to display research guides and staff.]*
 
 ## LibAnswers
 
-Documentation on using the LibAnswers API to display FAQs coming soon.
+*[Documentation on using the LibAnswers API to display FAQs coming soon.]*
 
 ## BobCat Embeddable Search Snippets
 
@@ -84,22 +84,27 @@ Read the wiki for more information: https://github.com/nyulibraries/bess/wiki
 
 ## BobCat Persistent Linking and Searching
 
-**Internal Use Only**
+*[Documentation on using the BobCat APIs to persistently link to records and searches coming soon]*
 
-http://wiki.library.nyu.edu/display/webdev/BobCat+Persistent+Linking
+Currently for **Internal Use Only**
 
-http://wiki.library.nyu.edu/display/webdev/BobCat+Search+Linking
+- http://wiki.library.nyu.edu/display/webdev/BobCat+Persistent+Linking
+- http://wiki.library.nyu.edu/display/webdev/BobCat+Search+Linking
 
 ## Aleph
 
-**IP-limited**
+*[Documentation on using the Aleph APIs coming soon]*
 
-https://github.com/scotdalton/exlibris-aleph
-https://github.com/nyulibraries/exlibris-nyu
+Currently for **Internal Use Only** and **IP-limited**
+
+- https://github.com/scotdalton/exlibris-aleph
+- https://github.com/nyulibraries/exlibris-nyu
 
 ## Primo
 
-**IP-limited**
+*[Documentation on using the Primo APIs coming soon]*
 
-https://github.com/scotdalton/exlibris-primo
-https://github.com/nyulibraries/exlibris-nyu
+Currently for **Internal Use Only** and **IP-limited**
+
+- https://github.com/scotdalton/exlibris-primo
+- https://github.com/nyulibraries/exlibris-nyu
