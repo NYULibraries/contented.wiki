@@ -1,6 +1,4 @@
-####What is House Style:
-
-[Visit GitHub!](www.github.com).
+#####What is House Style:
 
 House style attempts to standardize various spellings and forms of words. Common NYU Libraries' grammatical quandaries are also addressed. Standardized style is part of a more polished published face and it can also help save time, and set a tone. 
 
