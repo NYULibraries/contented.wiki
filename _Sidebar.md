@@ -2,3 +2,4 @@
 * [Project Outliers](Project Outliers)
 * [Cloud Services](Cloud Services)
 * [APIs](APIs)
+* [NYU-Libraries-Style-Guide](NYU-Libraries-Style-Guide)
