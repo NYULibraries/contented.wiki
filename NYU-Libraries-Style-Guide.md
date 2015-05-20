@@ -4,28 +4,28 @@ House style attempts to standardize various spellings and forms of words. Common
 
 This House Style Sheet is an organic document intended to grow and change over time to meet Library needs; its usefulness and accuracy depends on library-wide participation and cooperation. Want to suggest an addition? Email ntk2@nyu.edu  (some language and terms taken from House Style of Web Re-Design Committee Working Group, 2004) 
 
-|ApprovedTerms|Whatnottouse|Note|
+|Approved Terms|What not to use|Note|
 |---------------|----------------|-----|
-|Libraries||Libraries=singularnoun.,TheLibrariesisholdingitsannual.........|
-|TheLibraries'stafforLibrariesstaff||(botharecorrect)|
-|DeanofLibrariesCarolA.Mandel||informal|
-|CarolA.Mandel,deanoftheNYUDivisionofLibraries||formal|
+|Libraries||Libraries=singular noun.,The Libraries is holding its annual.........|
+|The Libraries' staff or Libraries staff||(both are correct)|
+|Dean of Libraries Carol A. Mandel||informal|
+|Carol A. Mandel, dean of the NYU Division of Libraries||formal|
 |**Collections**|||
-|TheBobstLibraryResearchCommons|Ref6,Ref5|4thand5thfloorsofBobst|
+|The Bobst Library Research Commons|Ref6,Ref5|4th and 5th floors of Bobst|
 |Ref1|||
-|**LocalTools**|||
-|MyWorkspace||MyWorkspaceisthe'containername'for'Mye-shelf',Mylibraryaccount','Myqueries',etc.|
+|**Local Tools**|||
+|My Workspace||My Workspace is the 'container name' for 'My e-shelf',My library account','My queries',etc.|
 |Books&More|BooksandMore||
-|Articles&Databases|ArticlesviaDatabases,norArticlesandDatabases||
-|NYUAnswers|LibAnswers||
-|RoomReservation|||
-|FindingAids|||
-|Tab:CourseReserves|||
-|Tab:DatabasesA-Z|||
-|Tab:Journals|E-JournalsA-Z|Note,Eiscapitalizedasit'saheader,butotherwise,ebooksandejournalsarelowercase|
-|BobCatStandard||UseasdifferentiationfromBobCat.StandardDescription:|
-|BobCat,BobCat,orBobCatArticles&Databases||ThetechnologybehindtheArticles&DatabasestabisXerxes,whichwepreviouslycalled'theArch.'Soifloggingabugorreportinganissueregardingissuesinthistab,theywillbeXerxesproblemsandshouldbeassignedtoBarnabyAlter.|
-|Researchguide(s)||Usefor:LibGuide(s),StandardDescription:|
+|Articles & Databases|Articles via Databases,nor Articles and Databases||
+|NYU Answers|Lib Answers||
+|Room Reservation|||
+|Finding Aids|||
+|Tab:Course Reserves|||
+|Tab:Databases A-Z|||
+|Tab:Journals|E-Journals A-Z|Note,E is capitalized as it's a header, but otherwise, ebooks and ejournals are lowercase|
+|BobCat Standard||Use as differentiation from BobCat. Standard Description:|
+|BobCat,BobCat,or BobCat Articles & Databases||The technology behind the Articles & Databases tab is Xerxes, which we previously called 'the Arch. 'So if logging a bug or reporting an issue regarding issues in this tab ,they will be Xerxes problems and should be assigned to Barnaby Alter.|
+|Research guide(s)||Use for:LibGuide(s),Standard Description:|
 |Articles&Databases||Newtablabelasof8.18.11|
 |GetIt(Available@GetIt)|Getit,Get-It,Get-it,orGetIt!Umlaut,SFX|Usefor:Umlaut,SFX|
 |BobCat|Bobcat(lowerc)Primo,librarycatalog||
@@ -56,25 +56,25 @@ This House Style Sheet is an organic document intended to grow and change over t
 |[NYUShanghaiLibrary](http://guides.nyu.edu/content.php?pid=477625&sid=3912208)|||
 |GlobalAcademicCenters|studyawaysite,globalcampuses|Officialnameasper[http://www.nyu.edu/global/global-academic-centers.html.](http://www.nyu.edu/global/global-academic-centers.html)IncludesbothPragueandsmallerstudysites,aswellasNYUADandNYUShanghaiLibrary|
 |**Services**|||
-|E-ZBorrow|notEZBorrow,EZ-Borrow|Officialservicename|
-|LibraryPrivileges||UseinsteadofAccessServices|
-|ReferenceServices|||
-|HelpSpot|||
-|DigitalStudio|||
-|AskaLibrarian||NotAsk-A-LibrarianorAsk-a-Librarian(nodashes),StandardDescription:|
-|InterlibraryLoan(ILL)|Illiad|Useinsteadof:ILL.InterlibraryLoan.USEwhenreferringtoservicewheretheNYULibraries,lendourownmaterialstomembersoftheoutsideworldortothedepartment/generalserviceinBobstLibrary|
-|CourseReserves||Usefor:ereserves(nolongerexists),reserves|
+|E-Z Borrow|not EZ Borrow, EZ-Borrow|Official service name|
+|Library Privileges||Use instead of Access Services|
+|Reference Services|||
+|Help Spot|||
+|Digital Studio|||
+|Ask a Librarian||Not Ask-A-Librarian or Ask-a-Librarian(no dashes),Standard Description:|
+|Inter library Loan(ILL)|Illiad|Use instead of:ILL.Inter library Loan.USE when referring to service where the NYU Libraries,lend our own materials to members of the outside world or to the department/general service in Bobst Library|
+|Course Reserves||Use for: ereserves(no longer exists),reserves|
 |**Departments**|||
 |KARMS|||
 |KADD|||
-|GetitDelivered|DeliveryServices|Anumbrellatermforthefollowingservices:ILL,paging,scanning|
-|**LibraryTerms**|||
-|indexes||Useinsteadof"indices"forpluralofindex|
-|Catalog||Useinsteadofcatalogue.|
-|LibraryInstruction||UseinsteadofB.I.,bibliographicinstruction|
-|ArticleDatabases||Use,insteadofindexes(unlessyouaretalkingabouttheprint).Usethis,morespecificterminsteadoferesources,electronicresources,online,resourceswhenappropriate.|
-|full-text||UseinsteadofFT,fulltext,fulltext.|
+|Get it Delivered|Delivery Services|An umbrella term for the following services:ILL,paging,scanning|
+|**Library Terms**|||
+|indexes||Use instead of"indices"for plural of index|
+|Catalog||Use instead of catalogue.|
+|Library Instruction||Use instead of B.I.,bibliographic instruction|
+|Article Databases||Use,instead of indexes(unless you are talking about the print). Use this,more specific term instead of eresources, electronic resources,online,resources when appropriate.|
+|full-text||Use instead of FT, fulltext, fulltext.|
 |website|||
-|offsite|||
-|login||asnounoradjective,oneword|
-|login||asverb:twowords|
+|off site|||
+|login||as noun or a djective,one word|
+|login||as verb: two words|
