@@ -40,8 +40,8 @@ This House Style Sheet is an organic document intended to grow and change over t
 |Institute of Fine Arts||Use instead of:IFA|
 |NYUAD||New York University Abu Dhabi Campus(not NYUAD)|
 |NYUNY||New York University New York Campus(not NYUNY,NYU Washington Square)|
-|1stFloorReferenceDesk(Not sure what this is going to be called)||Use instead of:Social Sciences and Humanities Reference Desk|
-|1stFloorReferenceCollection(Not sure what this is going to be called)|||
+|1st Floor Reference Desk(Not sure what this is going to be called)||Use instead of:Social Sciences and Humanities Reference Desk|
+|1st Floor Reference Collection(Not sure what this is going to be called)|||
 |New York University Archives||Use for:University Archives|
 |The Research Institute for the Study of Man||Usefor:RISM|
 |NYU-Poly||informal|
@@ -50,11 +50,11 @@ This House Style Sheet is an organic document intended to grow and change over t
 |The Bobst Library Computer Center(BLCC)||Use for:BLCC|
 |Data Services|Data Services|Note:for resources,use"Data and GIS"and for Service,use Data Services|
 |Digital Studio|||
-|LowerLevel1||UseinsteadofLL-1|
-|LowerLevel2||UseinteadofLL-2|
-|NewSchoolUniversityCenterLibrary||was[AdamandSophieGimbelArtandDesignLibrary]()until1/20/14(addresshaschangedtoo;see[locations](http://library.nyu.edu/about/locations.html)page)|
+|Lower Level 1||Use instead of LL-1|
+|Lower Level 2||Use instead of LL-2|
+|New School University Center Library||was[Adam and Sophie Gimbel Art and Design Library]()until1/20/14(address has changed too;see[locations](http://library.nyu.edu/about/locations.html)page)|
 |[NYUShanghaiLibrary](http://guides.nyu.edu/content.php?pid=477625&sid=3912208)|||
-|GlobalAcademicCenters|studyawaysite,globalcampuses|Officialnameasper[http://www.nyu.edu/global/global-academic-centers.html.](http://www.nyu.edu/global/global-academic-centers.html)IncludesbothPragueandsmallerstudysites,aswellasNYUADandNYUShanghaiLibrary|
+|GlobalAcademicCenters|studyawaysite,globalcampuses|Officialnameasper[http://www.nyu.edu/global/global-academic-centers.html.](http://www.nyu.edu/global/global-academic-centers.html)Includes both Prague and smaller study sites,as well as NYUAD and NYU Shanghai Library|
 |**Services**|||
 |E-Z Borrow|not EZ Borrow, EZ-Borrow|Official service name|
 |Library Privileges||Use instead of Access Services|
