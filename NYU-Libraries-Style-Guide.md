@@ -26,30 +26,30 @@ This House Style Sheet is an organic document intended to grow and change over t
 |BobCat Standard||Use as differentiation from BobCat. Standard Description:|
 |BobCat,BobCat,or BobCat Articles & Databases||The technology behind the Articles & Databases tab is Xerxes, which we previously called 'the Arch. 'So if logging a bug or reporting an issue regarding issues in this tab ,they will be Xerxes problems and should be assigned to Barnaby Alter.|
 |Research guide(s)||Use for:LibGuide(s),Standard Description:|
-|Articles&Databases||Newtablabelasof8.18.11|
+|Articles & Databases||Newtablabelasof8.18.11|
 |GetIt(Available@GetIt)|Getit,Get-It,Get-it,orGetIt!Umlaut,SFX|Usefor:Umlaut,SFX|
-|BobCat|Bobcat(lowerc)Primo,librarycatalog||
-|VirtualBusinessLibrary|VBL||
-|ejournal(s)||Onlycapitalizeatthebeginningofasentence.|
-|~~e-book(s)~~changedtoebooks01/2013|e-books,EBooks,E-Books|Onlycapitalizeatthebeginningofasentence|
-|**LibraryLocations**|||
-|BobstLibrary||USEthisshortenednameinmostcases.USEElmer,HolmesBobstLibrarywheninitiallydescribingthemain,libraryfortheuniversity.|
-|AveryFisherCenterforMusicandMedia|||
-|TheFalesLibrary&amp;SpecialCollections||Useinsteadof:Fales|
-|TheTamimentLibraryandRobertF.WagnerLaborArchives||Useinsteadof:Tamiment|
-|InstituteofFineArts||Useinsteadof:IFA|
-|NYUAD||NewYorkUniversityAbuDhabiCampus(notNYUAD)|
-|NYUNY||NewYorkUniversityNewYorkCampus(notNYUNY,NYUWashingtonSquare)|
-|1stFloorReferenceDesk(Notsurewhatthisisgoingtobecalled)||Useinsteadof:SocialSciencesandHumanitiesReferenceDesk|
-|1stFloorReferenceCollection(Notsurewhatthisisgoingtobecalled)|||
-|NewYorkUniversityArchives||Usefor:UniversityArchives|
-|TheResearchInstitutefortheStudyofMan||Usefor:RISM|
+|BobCat|Bobcat(lowerc)Primo,library catalog||
+|Virtual Business Library|VBL||
+|ejournal(s)||Only capitalize at the beginning of a sentence.|
+|~~e-book(s)~~changedtoebooks01/2013|e-books,EBooks,E-Books|Only capitalize at the beginning of a sentence.|
+|**Library Locations**|||
+|Bobst Library||USE this shortened name in most cases.USE Elmer,Holmes Bobst Library when initially describing the main,library for the university.|
+|Avery Fisher Center for Music and Media|||
+|The Fales Library&amp;Special Collections||Use instead of:Fales|
+|TheTamiment Library and Robert F.Wagner Labor Archives||Use instead of:Tamiment|
+|Institute of Fine Arts||Use instead of:IFA|
+|NYUAD||New York University Abu Dhabi Campus(not NYUAD)|
+|NYUNY||New York University New York Campus(not NYUNY,NYU Washington Square)|
+|1stFloorReferenceDesk(Not sure what this is going to be called)||Use instead of:Social Sciences and Humanities Reference Desk|
+|1stFloorReferenceCollection(Not sure what this is going to be called)|||
+|New York University Archives||Use for:University Archives|
+|The Research Institute for the Study of Man||Usefor:RISM|
 |NYU-Poly||informal|
-|BernDibnerLibrary||formal,useforBernDibner|
-|PolytechnicSchoolofEngineering|NYUPolytechnic|formal,useforNYUPoly|
-|TheBobstLibraryComputerCenter(BLCC)||Usefor:BLCC|
-|DataServices|DataServices|Note:forresources,use"DataandGIS"andforService,useDataServices|
-|DigitalStudio|||
+|Bern Dibner Library||formal,use for Bern Dibner|
+|Polytechnic School of Engineering|NYU Polytechnic|formal,use for NYUPoly|
+|The Bobst Library Computer Center(BLCC)||Use for:BLCC|
+|Data Services|Data Services|Note:for resources,use"Data and GIS"and for Service,use Data Services|
+|Digital Studio|||
 |LowerLevel1||UseinsteadofLL-1|
 |LowerLevel2||UseinteadofLL-2|
 |NewSchoolUniversityCenterLibrary||was[AdamandSophieGimbelArtandDesignLibrary]()until1/20/14(addresshaschangedtoo;see[locations](http://library.nyu.edu/about/locations.html)page)|
