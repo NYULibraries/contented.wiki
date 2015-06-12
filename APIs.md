@@ -11,6 +11,7 @@
 6. [BobCat Persistent Linking and Searching](#bobcat-persistent-linking-and-searching)
 7. [Aleph](#aleph)
 8. [Primo](#primo)
+9. [Libraryh3lp](#libraryh3lp)
 
 # Rooms
 
@@ -108,3 +109,15 @@ Currently for **Internal Use Only** and **IP-limited**
 
 - https://github.com/scotdalton/exlibris-primo
 - https://github.com/nyulibraries/exlibris-nyu
+
+## Libraryh3lp
+
+[Documentation on using the Libraryh3lp APIs]
+
+Libraryh3lp uses two APIs - REST and XMPP
+
+- https://dev.libraryh3lp.com/
+
+We currently have 14 versions of the Libraryh3lp chat widget.  It is highly customize-able and has it's own GUI for customizing colors, diplay, text, and fonts. 
+
+- https://us.libraryh3lp.com/dashboard/#/services 
