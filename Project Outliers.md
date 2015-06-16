@@ -1,5 +1,3 @@
-# Web Presence Project Outliers
-
 The following is a list of items that we'll need to address that aren't already addressed by a complete redesign and content overhaul:
 
 ## Virtual Business Library (VBL) Website

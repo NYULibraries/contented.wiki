@@ -1,5 +1,3 @@
-# Cloud Services
-
 _[Document the various cloud services used around Library ITS]_
 
 ## WebSolr

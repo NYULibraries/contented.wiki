@@ -1,5 +1,3 @@
-# APIs
-
 *[This is a work in progress]*
 
 # Table of Contents
@@ -118,6 +116,6 @@ Libraryh3lp uses two APIs - REST and XMPP
 
 - https://dev.libraryh3lp.com/
 
-We currently have 14 versions of the Libraryh3lp chat widget.  It is highly customize-able and has it's own GUI for customizing colors, diplay, text, and fonts. 
+We currently have 14 versions of the Libraryh3lp chat widget.  It is highly customize-able and has it's own GUI for customizing colors, diplay, text, and fonts.
 
-- https://us.libraryh3lp.com/dashboard/#/services 
+- https://us.libraryh3lp.com/dashboard/#/services

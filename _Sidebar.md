@@ -1,5 +1,11 @@
-* [Home](Home)
-* [Project Outliers](Project Outliers)
-* [Cloud Services](Cloud Services)
-* [APIs](APIs)
-* [NYU-Libraries-Style-Guide](NYU-Libraries-Style-Guide)
+[[Home]]
+
+[[Project Outliers]]
+
+[[Cloud Services]]
+
+[[APIs]]
+
+[[Tools and Widgets]]
+
+[[Style Guide]]
