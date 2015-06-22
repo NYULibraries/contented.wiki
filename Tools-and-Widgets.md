@@ -1,0 +1,112 @@
+This page briefly describes tools and widgets to be used within the NYU Libraries website, some are also further detailed on the [[APIs]] page.
+
+## BobCat embeddable search widget
+
+Allows us to embed the tabbed search box of the Libraries' central search interface, BobCat. The configuration is central and so the various sites using this widget will not have to individually update their embed when the central config is updated.
+
+### API output
+
+#### Option: `JavaScript`
+
+This is the best option for the NYU Libraries website. Since we use a static page generator we can't use the dynamic include script, and using static HTML is not ideal because it will not update when the central config is updated.
+
+##### Example
+
+###### Output
+
+```
+<script type="text/javascript" charset="utf-8" src="https://web1.library.nyu.edu/bobcat/embed?disp_select_view=NYU&disp_default_tab=all&disp_show_limit_to=true&disp_embed_css=true&format=embed_html_js"></script><noscript><a href="https://web1.library.nyu.edu/bobcat/embed?disp_select_view=NYU&disp_default_tab=all&disp_show_limit_to=true&disp_embed_css=true">Bobcat Embedded Search Box</a></noscript>
+```
+
+### Styling options
+
+The JavaScript embed can be fully stylized with CSS. There is even an option to get the widget without any styling by adding `&disp_embed_css=false` to the end of the query string.
+
+### Related links
+
+- [BobCat embeddable search widget generator](https://web1.library.nyu.edu/bobcat/)
+- [Source Code](https://github.com/nyulibraries/bess)
+- [Wiki](https://github.com/nyulibraries/bess/wiki)
+
+## Library Hours
+
+Gives us a Grid view for a the hours for all the libraries and departments. The grid can be made for a weekly view or the monthly view. Buttons are provided to show other months or weeks. LibCal Provides us the code for these widgets. But the one thing different about these widgets is that the CSS also needs to be copied in to our site not like the other widgets by LibCal.
+
+### API Output
+
+#### Option: `JavaScript`
+
+##### Example
+
+```
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script> 
+<link href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet"> 
+<script src="//netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script> 
+<script src="//maps.google.com/maps/api/js?sensor=false"></script>
+<script src="//api3.libcal.com/js/hours_full.js?002"></script> 
+<div id="s-lc-fhw1287"></div> 
+<script>
+$(function(){ 
+var slcfhw1287 = new $.LibCalHoursFull( $("#s-lc-fhw1287"), { iid: 1287, months: 3 }); 
+});
+</script> 
+
+<!-- Please note: The following styles are optional, feel free to modify! //-->
+<style>
+.s-lc-fhw-map { border:1px solid #ccc; width: 750px; height: 300px; } 
+.s-lc-fhw-pills { padding: 10px 0px; }
+/*week*/
+.s-lc-whw thead { background-color: #F5F5F5; }
+.s-lc-whw-head-date { color: #999; }
+.s-lc-whw-today-h {  background-color: #ddd; }
+.s-lc-whw-today { background-color: #F5F5F5; } 
+.s-lc-whw-bh { text-align: right; white-space: nowrap; }
+.s-lc-whw-locname { font-weight: bold;}
+.s-lc-whw-sublocname{ padding-left: 10px!important; }
+.s-lc-whw-footnote { color: #555; font-size: 80%; }
+.s-lc-whw-footnote td:hover { background-color:#fff!important;} 
+/*month*/
+.s-lc-mhw-tb { width: 100%; border: 1px solid #ddd; border-collapse: collapse; border-spacing: 0; } 
+.s-lc-mhw-tb th, .s-lc-mhw-tb td { border: 1px solid #ddd; vertical-align: top; } 
+.s-lc-mhw-tb thead { background-color: #F5F5F5; } 
+.s-lc-mhw-header { text-align: center; } 
+.s-lc-mhw-header-date { text-align: center; display: inline-block; margin-top: 5px; font-size: 130%; } 
+.s-lc-mhw-days td { text-align: center; font-weight: bold; min-width: 14.28%; max-width: 14.28%; width: 14.28%;} 
+.s-lc-mhw-day-l { color: #555; text-align: right; padding: 2px; font-size: 11px; } 
+.s-lc-mhw-cells { height: 50px; } 
+.s-lc-mhw-fnc { color: #555; } 
+.s-lc-mhw-loc { font-size: 11px; padding: 2px; border-radius: 4px; margin-bottom: 1px; color: #fff;  } 
+.s-lc-mhw-subloc { margin-left: 5px;} 
+.s-lc-mhw-footnote-cal { font-size: 86%;}
+.loc_978 { background-color: #000000; } .lib_978 { border-left: 5px solid #000000 }
+.loc_1538 { background-color: #000000; } 
+.loc_1539 { background-color: #000000; } 
+.loc_988 { background-color: #000000; } 
+.loc_1531 { background-color: #000000; } 
+.loc_1533 { background-color: #000000; } 
+.loc_1529 { background-color: #000000; } 
+.loc_1530 { background-color: #000000; } 
+.loc_990 { background-color: #000000; } 
+.loc_1534 { background-color: #000000; } 
+.loc_991 { background-color: #000000; } 
+.loc_1532 { background-color: #000000; } 
+.loc_1535 { background-color: #000000; } 
+.loc_1536 { background-color: #000000; } 
+.loc_1537 { background-color: #000000; } 
+.loc_1096 { background-color: #000000; } .lib_1096 { border-left: 5px solid #000000 }
+.loc_1395 { background-color: #000000; } .lib_1395 { border-left: 5px solid #000000 }
+.loc_1527 { background-color: #000000; } 
+.loc_1100 { background-color: #000000; } .lib_1100 { border-left: 5px solid #000000 }
+.loc_1103 { background-color: #000000; } .lib_1103 { border-left: 5px solid #000000 }
+.loc_1105 { background-color: #000000; } .lib_1105 { border-left: 5px solid #000000 }
+.loc_1106 { background-color: #000000; } 
+.loc_1528 { background-color: #000000; } .lib_1528 { border-left: 5px solid #000000 }
+</style>
+```
+
+### Styling options
+
+The CSS that is being copied in can be tweaked to suit our needs so we don't have to change it in LibCal.
+
+
+### Related Links
