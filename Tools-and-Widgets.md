@@ -5,6 +5,7 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 1. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
 2. [Library Hours](#library-hours)
 3. [Library Classes](#library-classes)
+4. [LibGuides](#libguides)
 
 
 ## BobCat embeddable search widget
@@ -159,3 +160,5 @@ Libcal provides an edit CSS option in it's settings tab for mini and Full calend
 ### Related Links
 
 - [Libcal Calendars](http://support.springshare.com/LibCal/calendars/displayoptions)
+
+## LibGuides
