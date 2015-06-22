@@ -110,3 +110,5 @@ The CSS that is being copied in can be tweaked to suit our needs so we don't hav
 
 
 ### Related Links
+
+- [Libcal Hours](http://support.springshare.com/libcal/hours)
