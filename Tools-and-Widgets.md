@@ -128,3 +128,32 @@ The CSS that is being copied in can be tweaked to suit our needs so we don't hav
 - [Libcal Hours](http://support.springshare.com/libcal/hours)
 
 ## Library Classes
+
+LibCal widgets for Calendar provide us with  3 main options.
+
+  1. Full Calendar : Monthly view of all the events listed on their particular date.
+  2. Mini Calendar : Monthly Calendar(small) with the events listed below it.
+  3. List Events   : List Of events (filter: today, this week, next 2 weeks, month)
+
+### API output
+
+#### Option: `JavaScript`
+
+##### Example
+
+The Calendar is an iframe element and it gives all the events listed in the calendar who's is passed in the 'cal_id' parameter. Also we can also filter according to the owners or in our case departments by passing the id of the department in the 'z' attribute. 
+
+```
+MiniCalendar
+
+<iframe src="https://api3.libcal.com/embed_mini_calendar.php?mode=month&iid=1287&cal_id=1564&l=5&tar=0&h=450&c=&z=" style="border-width:0" width="180" height="450" frameborder="0" scrolling="no"></iframe>
+
+```
+
+### Styling options
+
+Libcal provides an edit CSS option in it's settings tab for mini and Full calendar both.
+
+### Related Links
+
+- [Libcal Calendars](http://support.springshare.com/LibCal/calendars/displayoptions)
