@@ -143,6 +143,11 @@ GET:  https://api3.libcal.com/api_hours_grid.php?iid=1287&format=json&weeks=1&ca
 
 Library Classes is not a separate API in LibApps. We have just created a Library Classes Calendar in LibCal which contains also include registeration forms. The API just returns a JSON of all the events including all it's attributes title, seats available, location,URL, description, date, start and end time. It can also return a sinlge event if we pass the ID
 
+
+### Example
+
+*GET a Library Class:*
+
 ```
 GET:  https://api2.libcal.com/1.0/events/?iid=1287&cal_id=1564&key=6c79e5927411143f2ddb85e3b2e1ea46
 
