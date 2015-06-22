@@ -50,10 +50,10 @@ Gives us a Grid view for a the hours for all the libraries and departments. The 
 <script src="//netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script> 
 <script src="//maps.google.com/maps/api/js?sensor=false"></script>
 <script src="//api3.libcal.com/js/hours_full.js?002"></script> 
-<div id="s-lc-fhw1287"></div> 
+<div id="Hours"></div> 
 <script>
 $(function(){ 
-var slcfhw1287 = new $.LibCalHoursFull( $("#s-lc-fhw1287"), { iid: 1287, months: 3 }); 
+var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, months: 3 }); 
 });
 </script> 
 
@@ -108,6 +108,7 @@ var slcfhw1287 = new $.LibCalHoursFull( $("#s-lc-fhw1287"), { iid: 1287, months:
 .loc_1106 { background-color: #000000; } 
 .loc_1528 { background-color: #000000; } .lib_1528 { border-left: 5px solid #000000 }
 </style>
+<div id = ""></div>
 ```
 
 ### Styling options
