@@ -4,6 +4,7 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 # Table of Contents
 1. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
 2. [Library Hours](#library-hours)
+3. [Library Classes](#library-classes)
 
 
 ## BobCat embeddable search widget
@@ -125,3 +126,5 @@ The CSS that is being copied in can be tweaked to suit our needs so we don't hav
 ### Related Links
 
 - [Libcal Hours](http://support.springshare.com/libcal/hours)
+
+## Library Classes
