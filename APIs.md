@@ -5,11 +5,12 @@
 2. [Privileges Guide](#privileges-guide)
 3. [Library Hours](#library-hours)
 4. [LibGuides](#libguides)
-5. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
-6. [BobCat Persistent Linking and Searching](#bobcat-persistent-linking-and-searching)
-7. [Aleph](#aleph)
-8. [Primo](#primo)
-9. [Libraryh3lp](#libraryh3lp)
+5. [Library Classes](#library-classes)
+6. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
+7. [BobCat Persistent Linking and Searching](#bobcat-persistent-linking-and-searching)
+8. [Aleph](#aleph)
+9. [Primo](#primo)
+10. [Libraryh3lp](#libraryh3lp)
 
 # Rooms
 
@@ -138,6 +139,59 @@ GET:  https://api3.libcal.com/api_hours_grid.php?iid=1287&format=json&weeks=1&ca
 
 ```
 
+## Library CLasses
+
+Library Classes is not a separate API in LibApps. We have just created a Library Classes Calendar in LibCal which contains also include registeration forms. The API just returns a JSON of all the events including all it's attributes title, seats available, location,URL, description, date, start and end time. It can also return a sinlge event if we pass the ID
+
+```
+GET:  https://api2.libcal.com/1.0/events/?iid=1287&cal_id=1564&key=6c79e5927411143f2ddb85e3b2e1ea46
+
+"events": [
+  {
+    "id": "2092088",
+    "title": "Data Management in Stata",
+    "allday": false,
+    "start": "2015-06-22T12:30:00-04:00",
+    "end": "2015-06-22T14:30:00-04:00",
+    "description": "<style type=\"text/css\"><!--\r\n/* Font Definitions */\r\n@font-face\r\n\t{font-family:\"ＭＳ 明朝\";\r\n\tmso-font-charset:78;\r\n\tmso-generic-font-family:auto;\r\n\tmso-font-pitch:variable;\r\n\tmso-font-signature:1 134676480 16 0 131072 0;}\r\n@font-face\r\n\t{font-family:\"Cambria Math\";\r\n\tpanose-1:2 4 5 3 5 4 6 3 2 4;\r\n\tmso-font-charset:0;\r\n\tmso-generic-font-family:auto;\r\n\tmso-font-pitch:variable;\r\n\tmso-font-signature:-536870145 1107305727 0 0 415 0;}\r\n@font-face\r\n\t{font-family:Cambria;\r\n\tpanose-1:2 4 5 3 5 4 6 3 2 4;\r\n\tmso-font-charset:0;\r\n\tmso-generic-font-family:auto;\r\n\tmso-font-pitch:variable;\r\n\tmso-font-signature:-536870145 1073743103 0 0 415 0;}\r\n /* Style Definitions */\r\np.MsoNormal, li.MsoNormal, div.MsoNormal\r\n\t{mso-style-unhide:no;\r\n\tmso-style-qformat:yes;\r\n\tmso-style-parent:\"\";\r\n\tmargin:0in;\r\n\tmargin-bottom:.0001pt;\r\n\tmso-pagination:widow-orphan;\r\n\tfont-size:12.0pt;\r\n\tfont-family:Cambria;\r\n\tmso-ascii-font-family:Cambria;\r\n\tmso-ascii-theme-font:minor-latin;\r\n\tmso-fareast-font-family:\"ＭＳ 明朝\";\r\n\tmso-fareast-theme-font:minor-fareast;\r\n\tmso-hansi-font-family:Cambria;\r\n\tmso-hansi-theme-font:minor-latin;\r\n\tmso-bidi-font-family:\"Times New Roman\";\r\n\tmso-bidi-theme-font:minor-bidi;}\r\n.MsoChpDefault\r\n\t{mso-style-type:export-only;\r\n\tmso-default-props:yes;\r\n\tfont-family:Cambria;\r\n\tmso-ascii-font-family:Cambria;\r\n\tmso-ascii-theme-font:minor-latin;\r\n\tmso-fareast-font-family:\"ＭＳ 明朝\";\r\n\tmso-fareast-theme-font:minor-fareast;\r\n\tmso-hansi-font-family:Cambria;\r\n\tmso-hansi-theme-font:minor-latin;\r\n\tmso-bidi-font-family:\"Times New Roman\";\r\n\tmso-bidi-theme-font:minor-bidi;}\r\n@page WordSection1\r\n\t{size:8.5in 11.0in;\r\n\tmargin:1.0in 1.25in 1.0in 1.25in;\r\n\tmso-header-margin:.5in;\r\n\tmso-footer-margin:.5in;\r\n\tmso-paper-source:0;}\r\ndiv.WordSection1\r\n\t{page:WordSection1;}\r\n-->\r\n</style>\r\n<style type=\"text/css\"><!--\r\ntd {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}\r\n-->\r\n</style>\r\n<p class=\"MsoNormal\" style=\"mso-outline-level: 1;\"><span style=\"font-family: helvetica; font-size: small; white-space: pre-wrap;\">Prior experience with Stata required!! </span></p>\r\n\r\n<p class=\"MsoNormal\" style=\"mso-outline-level: 1;\"><span style=\"font-family: helvetica; font-size: small; white-space: pre-wrap;\">&nbsp;</span></p>\r\n\r\n<p class=\"MsoNormal\" style=\"mso-outline-level: 1;\"><span style=\"font-family: helvetica; font-size: small; white-space: pre-wrap;\">In this tutorial, data management tools such as merging, reshaping, conditional statements, and beginner loops will be covered. Attendees should already understand basic Stata syntax and should have used Stata on their own previously. </span></p>\r\n\r\n<p class=\"MsoNormal\" style=\"mso-outline-level: 1;\"><span style=\"font-size: 9pt; font-family: helvetica;\">&nbsp;</span></p>\r\n\r\n<p class=\"MsoNormal\" style=\"mso-outline-level: 1;\"><span style=\"color: #333333; font-family: Helvetica; font-size: small; line-height: 12px;\">For an overview of class materials please visit&nbsp;</span><a href=\"http://guides.nyu.edu/DS_classes\" style=\"color: #2954d1; text-decoration: none; font-family: Helvetica; font-size: small; line-height: 12px;\" target=\"_blank\">this&nbsp;page</a><span style=\"color: #333333; font-family: Helvetica; font-size: small; line-height: 12px;\">.</span></p>",
+    "url": {
+        "public": "http://nyu.libcal.com/event/2092088",
+        "admin": "http://nyu.libcal.com/aevent.php?c=1564&m=edit&event_id=2092088"
+    },
+    "location": {
+        "id": "2553",
+        "type": "0",
+        "name": "Bobst Library, Rm. 617, 6th Floor"
+    },
+    "campus": {
+        "id": "909",
+        "name": "Bobst Library"
+    },
+    "category": [
+        {
+            "id": "4295",
+            "name": "Data Services classes"
+        }
+    ],
+    "owner": {
+        "id": "6788",
+        "name": "Data Services"
+    },
+    "presenter": "Woo Chang Kang",
+    "calendar": {
+        "id": "1564",
+        "name": "Library Classes",
+        "public": "http://nyu.libcal.com/calendar/classes",
+        "admin": "http://nyu.libcal.com/calendar_admin.php?cal_id=1564"
+    },
+    "registration": true,
+    "seats": 20,
+    "seats_taken": 0,
+    "wait_list": true,
+    "color": "#80FF80"
+  },
+
+  ```
 
 ## LibGuides
 
