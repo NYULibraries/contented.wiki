@@ -65,6 +65,14 @@ Read the wiki for full documentation: https://github.com/NYULibraries/privileges
 
 ## Library Hours
 
+It's not listed as an API in LibCal but if you read into the widget; the link for a JSON data can be found. The idea behind the LibCal Hours JSON feed API is that it imports all the libraries and it's corresponding departments (there are no sub-departments only two level hierarchy) and all the hours and dates for that library or department (from current date up-till a year but that can be modified to lesser time). The hours of operation are grouped with the corresponding date. The idea behind the timings is that either the library is open 24 hours or for a time period. Anything different from the weekly schedule is listed as exception in LibCal Hours Back-end entries but we don't see that in the JSON feed.
+
+In addition to weekly hours the JSON feed also  gives out some text/notes like Description/Intro, Contact Info,Footnote of the library or department. One of the most important feature is the Map Latitude and Longitude which we can feed into a Google map.
+
+### Example
+
+*GET one Library's Hours:*
+
 ```
 GET:  https://api3.libcal.com/api_hours_grid.php?iid=1287&format=json&weeks=1&callback=?
 
