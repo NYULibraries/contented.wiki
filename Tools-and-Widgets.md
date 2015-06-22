@@ -44,7 +44,7 @@ Gives us a Grid view for a the hours for all the libraries and departments. The 
 
 ##### Example
 
-NYU University ID : 1287
+NYU University ID in springshare LibCal: 1287
 
 Number of months to Import : 3
 
