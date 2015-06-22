@@ -137,6 +137,8 @@ LibCal widgets for Calendar provide us with  3 main options.
 
 ### API output
 
+[Libcal Full Calendar](http://nyu.libcal.com/calendar/classes)
+
 #### Option: `JavaScript`
 
 ##### Example
