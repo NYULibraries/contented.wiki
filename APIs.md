@@ -65,6 +65,7 @@ Read the wiki for full documentation: https://github.com/NYULibraries/privileges
 
 ## Library Hours
 
+```
 GET:  https://api3.libcal.com/api_hours_grid.php?iid=1287&format=json&weeks=1&callback=?
 
     "locations": [
@@ -126,7 +127,7 @@ GET:  https://api3.libcal.com/api_hours_grid.php?iid=1287&format=json&weeks=1&ca
                     }
                 ]
             }
-
+```
 
 
 ## LibGuides
