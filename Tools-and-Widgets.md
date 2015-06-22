@@ -1,5 +1,11 @@
 This page briefly describes tools and widgets to be used within the NYU Libraries website, some are also further detailed on the [[APIs]] page.
 
+
+# Table of Contents
+1. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
+2. [Library Hours](#library-hours)
+
+
 ## BobCat embeddable search widget
 
 Allows us to embed the tabbed search box of the Libraries' central search interface, BobCat. The configuration is central and so the various sites using this widget will not have to individually update their embed when the central config is updated.
