@@ -65,7 +65,69 @@ Read the wiki for full documentation: https://github.com/NYULibraries/privileges
 
 ## Library Hours
 
-*[Documentation on using the LibCal API to display hours of various library locations coming soon.]*
+GET:  https://api3.libcal.com/api_hours_grid.php?iid=1287&format=json&weeks=1&callback=?
+
+    "locations": [
+            {
+                "lid": 978,
+                "name": "Elmer Holmes Bobst Library",
+                "category": "library",
+                "desc": "<p>Test adding&nbsp;&#39;Library Card&quot; object into spaces API&nbsp;</p>",
+                "url": "",
+                "contact": "<p>212-998-2550;mail@nyu.edu;EST;70 Washington Square South;New York NY 10012</p>",
+                "fn": "",
+                "lat": "40.729447",
+                "long": "-73.997356",
+                "color": "#000000",
+                "weeks": [
+                    {
+                        "Sunday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-21"
+                        },
+                        "Monday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-22"
+                        },
+                        "Tuesday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-23"
+                        },
+                        "Wednesday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-24"
+                        },
+                        "Thursday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-25"
+                        },
+                        "Friday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-26"
+                        },
+                        "Saturday": {
+                            "times": {
+                                "status": "not-set"
+                            },
+                            "date": "2015-06-27"
+                        }
+                    }
+                ]
+            }
+
+
 
 ## LibGuides
 
