@@ -44,6 +44,10 @@ Gives us a Grid view for a the hours for all the libraries and departments. The 
 
 ##### Example
 
+NYU University ID : 1287
+Number of months to Import : 3
+Html Div to display : "Hours"
+
 ```
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script> 
 <link href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet"> 
