@@ -309,9 +309,6 @@ GET: http://lgapi.libapps.com/1.1/accounts?site_id=873&key=2858324794af97c07579e
 ]
 ```
 
-
-*[Documentation on using the LibGuides API to display research guides and staff.]*
-
 ## LibAnswers
 
 *[Documentation on using the LibAnswers API to display FAQs coming soon.]*
