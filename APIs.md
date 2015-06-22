@@ -200,6 +200,116 @@ GET:  https://api2.libcal.com/1.0/events/?iid=1287&cal_id=1564&key=6c79e59274111
 
 ## LibGuides
 
+The LibGuides API is built to only return a list of Guides for the Library. It does not return the content inside the guide. It can be tweaked to return a set of guides classified by a filter on subjects or group id's or tags.
+
+The LibGuides API has an additional feature to give us all the user accounts registered for LibGuides. The result can also be filtered according to subjects.  
+
+
+```
+Guides
+
+GET: http://lgapi.libapps.com/1.1/guides?site_id=873&key=2858324794af97c07579ec127e62532c&expand=owner,pages,pages.boxes
+
+[
+   {
+      "id":"140",
+      "type_id":"1",
+      "site_id":"1",
+      "owner_id":"2",
+      "group_id":"0",
+      "name":"System Lists",
+      "description":"",
+      "redirect_url":"",
+      "status":"1",
+      "published":"2013-12-06 23:20:30",
+      "created":"2013-09-28 22:54:33",
+      "updated":"2015-01-02 00:00:38",
+      "modified":"2015-01-02 00:00:38",
+      "slug_id":"0",
+      "friendly_url":null,
+      "nav_type":"0",
+      "count_hit":"0",
+      "url":"http:\/\/jc.libguides.net\/c.php?g=140",
+      "status_label":"Published",
+      "type_label":"General Purpose Guide",
+      "owner":{
+         "id":"2",
+         "first_name":"JC",
+         "last_name":"O'Donnell",
+         "email":"jc@springshare.com",
+         "title":null,
+         "signature":"",
+         "created_by":"0",
+         "created":"2013-09-03 23:49:55",
+         "updated":"2014-11-26 19:52:15"
+      }
+   }
+]
+```
+```
+STAFF
+
+GET: http://lgapi.libapps.com/1.1/accounts?site_id=873&key=2858324794af97c07579ec127e62532c&expand=profile
+
+[
+   {
+      "id":"2",
+      "email":"jc@springshare.com",
+      "first_name":"JC",
+      "last_name":"O'Donnell",
+      "title":null,
+      "signature":"",
+      "created_by":"0",
+      "created":"2013-09-03 23:49:55",
+      "updated":"2014-11-26 19:52:15",
+      "profile":{
+         "id":11,
+         "account_id":2,
+         "customer_id":2,
+         "box":{
+            "title":""
+         },
+         "image":{
+            "show":1,
+            "file":"robot_miyazaki.jpg"
+         },
+         "en_page":1,
+         "page":null,
+         "widget_la":"",
+         "widget_lc":"",
+         "widget_other":"",
+         "connect":{
+            "email":"jc@springshare.com",
+            "facebook":"http:\/\/facebook.com\/jc",
+            "flickr":"http:\/\/flickr.com\/jc",
+            "googleplus":"http:\/\/plus.google.com\/jc",
+            "linkedin":"http:\/\/linkedin.com\/jc",
+            "_empty_":"http:\/\/pinterest.com\/jc",
+            "twitter":"http:\/\/twitter.com\/jc",
+            "youtube":"http:\/\/youtube.com\/jc",
+            "librarything":"http:\/\/LibraryThing.com\/jc",
+            "goodreads":"http:\/\/LibraryThing.com\/jc",
+            "shelfari":"http:\/\/LibraryThing.com\/jc",
+            "skype":"http:\/\/LibraryThing.com\/jc",
+            "website":"http:\/\/LibraryThing.com\/jc"
+         },
+         "display":{
+            "disp_widget_other":"0",
+            "disp_widget_la":"0",
+            "disp_connect_general":"1",
+            "disp_widget_lc":"0",
+            "disp_connect_social":"1",
+            "disp_connect_libraries":"1"
+         },
+         "created":"2013-09-20 17:15:37",
+         "updated":"2014-08-08 21:04:36",
+         "url":"http:\/\/jc.libguides.net\/prf.php?account_id=2"
+      }
+   }
+]
+```
+
+
 *[Documentation on using the LibGuides API to display research guides and staff.]*
 
 ## LibAnswers
