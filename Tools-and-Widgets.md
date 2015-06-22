@@ -162,3 +162,42 @@ Libcal provides an edit CSS option in it's settings tab for mini and Full calend
 - [Libcal Calendars](http://support.springshare.com/LibCal/calendars/displayoptions)
 
 ## LibGuides
+
+One of Libapps most extensive tools. We can embed all the guides in our pages filtered by groups, subjects, accounts eys. We can even embed search. We can limit the results and also list them according to published dates. We even have the option to open up in a new tab which will come in handy for redirects. The LibGuides Widgets Reservoir provides us with the following :
+
+  1. Guides : Lists all Guides.
+  2. A-Z List : Lists the A-Z List Database.
+  3. Users : Lists all the staff members regsitered in LibGuides.
+  4. Subjects
+  5. Groups
+  6. Tags
+  7. Content Box
+  8. Guide/Page
+  9. Search Box
+
+### API output
+
+[Guides](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817)
+
+
+#### Option: `JavaScript`,`URL`,`IFrame`
+
+##### Example
+
+```
+GUIDES
+
+<script>
+springshare_widget_config_1435004512503 = { path: 'guides' };
+</script>
+<div id="s-lg-widget-1435004512503"></div>
+<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+"://lgapi.libapps.com/widgets.php?site_id=873&widget_type=1&search_terms=&search_match=2&sort_by=name&list_format=1&drop_text=Select+a+Guide...&output_format=1&load_type=2&enable_description=0&enable_group_search_limit=0&enable_subject_search_limit=0&widget_title=Guide+List&widget_height=250&widget_width=100%25&widget_link_color=2954d1&widget_embed_type=1&num_results=0&enable_more_results=1&window_target=2&config_id=1435004512503";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","s-lg-widget-script-1435004512503");</script>
+
+```
+### Styling options
+
+CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header has already been added.
+
+### Related Links
+
+- [LibGuides](http://support.springshare.com/libguides/widgets)
