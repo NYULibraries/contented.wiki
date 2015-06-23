@@ -274,6 +274,8 @@ Note : We only control Tags. Try not to put spaces in tags use '-'(hyphen) inste
 
 # WordPress Blog
 
+All Blogs have an RSS feed for subscription so the idea is to pull those feeds using that URL for subscription. Google feed loading JSApi API is used to load those feeds onto our site. All the feeds have standard attributes like  URL link, title, description and published date.
+
 ### API output
 
 #### Option: `URL`
