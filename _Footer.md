@@ -1,1 +1,1 @@
-![[NYU Libraries](library.nyu.edu)](https://raw.githubusercontent.com/NYULibraries/nyulibraries-assets/master/lib/assets/images/nyulibraries/nyu/header.png)
+![[NYU Libraries](https://library.nyu.edu)](https://raw.githubusercontent.com/NYULibraries/nyulibraries-assets/master/lib/assets/images/nyulibraries/nyu/header.png)
