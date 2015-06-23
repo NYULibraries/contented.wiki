@@ -205,6 +205,9 @@ The LibGuides API is built to only return a list of Guides for the Library. It d
 
 The LibGuides API has an additional feature to give us all the user accounts registered for LibGuides. The result can also be filtered according to subjects.  
 
+### Example
+
+*GET a Library Guides:*
 
 ```
 Guides
@@ -247,6 +250,11 @@ GET: http://lgapi.libapps.com/1.1/guides?site_id=873&key=2858324794af97c07579ec1
    }
 ]
 ```
+
+### Example
+
+*GET a Library Staff:* 
+
 ```
 STAFF
 
@@ -312,7 +320,56 @@ GET: http://lgapi.libapps.com/1.1/accounts?site_id=873&key=2858324794af97c07579e
 
 ## LibAnswers
 
-*[Documentation on using the LibAnswers API to display FAQs coming soon.]*
+LibAnswers API returns a JSON object of all the FAQ's. It has filtering capability for topics and groups. It is highly inquisitive too it can also return results for a search query. The URL call can also be modified to sort and also limit the results. One of the most important features is that we can even sort them according to most popular or recently updated or added or even by page.
+
+### Example
+
+*GET a Library FAQ's:*
+
+```
+All FAQ's
+
+GET:  https://api2.libanswers.com/1.0/faqs?iid=315
+
+{
+    "faqs": [
+        {
+            "faqid": "53681",
+            "group_id": "369",
+            "question": "Does this work?",
+            "details": "",
+            "answer": "<p>Looks like it</p>",
+            "owner": {
+                "id": "13978",
+                "name": "Amay Yadav"
+            },
+            "totalhits": "6",
+            "created": "2015-04-29 15:17:41",
+            "updated": "2015-04-29 15:41:06",
+            "votes": {
+                "yes": "0",
+                "no": "0"
+            },
+            "url": {
+                "public": "//nyu.beta.libanswers.com/faq/53681",
+                "admin": "http://nyu.beta.libanswers.com/faq.php?faqid=53681"
+            },
+            "topics": [
+                {
+                    "id": 13460,
+                    "name": "testing",
+                    "url": "nyu.beta.libanswers.com/search/?topics=testing"
+                }
+            ],
+            "keywords": [],
+            "links": [],
+            "files": [],
+            "media": []
+        }
+    ]
+}
+
+```
 
 ## BobCat Embeddable Search Snippets
 
