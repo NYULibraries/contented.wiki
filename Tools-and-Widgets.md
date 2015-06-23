@@ -220,6 +220,24 @@ The API is extensive and includes the capability to segregating the FAQ’s usin
 ##### Example
 
 
+Note: The numbers below are i.e. 1810 are created LibAnswers themselves
+
+```
+FAQ's
+
+<script src="//api2.libanswers.com/1.0/widgets/1810"></script>
+<div id="s-la-widget-1810"></div>
+
+view at : [FAQ's](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1808)
+
+Topics 
+
+<script src="//api2.libanswers.com/1.0/widgets/1809"></script>
+<div id="s-la-widget-1809"></div>
+
+view at: [Topics](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1809)
+
+```
 ### Styling options
 
 The CSS of all these widgets is editable and you’ll see an edit CSS pane when you are making the widgets.
