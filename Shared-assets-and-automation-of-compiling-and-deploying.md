@@ -1,4 +1,4 @@
-# Documentation on shared-assets and automation of compiling and deploying
+# Shared-assets and automation of compiling and deploying
 
 ## Why we are using shared assets?
 
