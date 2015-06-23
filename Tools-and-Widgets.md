@@ -255,3 +255,11 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 #### Option: `URL`
 
 ##### Example
+
+### Styling options
+
+There are no widgets so their is no styling option. Have to construct our own calendar view and feed events into that.
+
+### Related Links
+
+- [Live Whale Events URL Guidelines](https://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials/promote-your-events/using-feeds.html)
