@@ -6,7 +6,7 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 2. [Library Hours](#library-hours)
 3. [Library Classes](#library-classes)
 4. [LibGuides](#libguides)
-
+5. [LibAnswers](#libanswers)
 
 ## BobCat embeddable search widget
 
@@ -201,3 +201,17 @@ CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header 
 ### Related Links
 
 - [LibGuides](http://support.springshare.com/libguides/widgets)
+
+# LibAnswers
+
+### API output
+
+#### Option: `JavaScript`,`URL`,`IFrame`
+
+##### Example
+
+### Styling options
+
+### Related Links
+
+- [LibAnswers](http://support.springshare.com/libanswers/apiwidgets)
