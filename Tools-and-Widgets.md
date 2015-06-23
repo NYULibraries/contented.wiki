@@ -204,6 +204,13 @@ CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header 
 
 # LibAnswers
 
+The API is extensive and includes the capability to segregating the FAQ’s using options like  search, categorize and tagging them.Their are 4 separate widgets and each one of them is crucial for full functionality of the system.
+
+  1. FAQ’s        :  lists all FAQ’s alongwith the category, tags, number of views and last updated. 
+  2. Topics 
+  3. Search Form  : Search text box not very effective but it’s still something.
+  4. Question     : Question form that let’s anybody ask a question
+
 ### API output
 
 [FAQ's](http://nyu.beta.libanswers.com)
@@ -211,6 +218,7 @@ CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header 
 #### Option: `JavaScript`,`URL`
 
 ##### Example
+
 
 ### Styling options
 
