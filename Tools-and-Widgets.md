@@ -1,4 +1,4 @@
-This page briefly describes tools and widgets to be used within the NYU Libraries website, some are also further detailed on the [[APIs]] page.
+This page briefly describes tools and widgets to be used within the NYU Libraries website, some are also further detailed on the [[Libraries APIs]] page.
 
 
 # Table of Contents
