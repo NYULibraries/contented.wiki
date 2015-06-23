@@ -248,3 +248,10 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 
 # Live Whale Events
 
+### API output
+
+[NYU Libraries Events](https://events.nyu.edu/#view/all/group/nyu-libraries)
+
+#### Option: `URL`
+
+##### Example
