@@ -256,6 +256,10 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 
 ##### Example
 
+- [RSS Feed for all Live Whale Events in NYU Libraries Group](http://events.nyu.edu/live/rss/events/group/nyu-libraries)
+- [ICal file for all Live Whale Events in NYU Libraries Group](http://events.nyu.edu/live/ical/events/group/nyu-libraries)
+- [RSS Feed for all Live Whale Events in NYU Libraries Group with tag library-classes categorized under Programs](http://events.nyu.edu/live/rss/events/group/nyu-libraries/categories/programs/tag/library-classes)
+
 ### Styling options
 
 There are no widgets so their is no styling option. Have to construct our own calendar view and feed events into that.
@@ -263,3 +267,6 @@ There are no widgets so their is no styling option. Have to construct our own ca
 ### Related Links
 
 - [Live Whale Events URL Guidelines](https://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials/promote-your-events/using-feeds.html)
+- [Event Tutorials](http://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials.html)
+
+Note : We only control Tags. Try not to put spaces in tags use '-'(hyphen) instead.
