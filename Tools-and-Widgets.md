@@ -8,6 +8,7 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 4. [LibGuides](#libguides)
 5. [LibAnswers](#libanswers)
 6. [Live Whale Events](#live-whale-events)
+7. [WordPress Blog](#wordpress-blog)
 
 ## BobCat embeddable search widget
 
@@ -270,3 +271,20 @@ There are no widgets so their is no styling option. Have to construct our own ca
 - [Event Tutorials](http://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials.html)
 
 Note : We only control Tags. Try not to put spaces in tags use '-'(hyphen) instead.
+
+# WordPress Blog
+
+### API output
+
+#### Option: `URL`
+
+##### Example
+
+### Styling options
+
+There are no widgets so their is no styling option. Have to construct our own calendar view and feed events into that.
+
+### Related Links
+
+- [Jsapi](https://developers.google.com/feed/v1/devguide)
+- [Digital Studio Blog Feed](https://wp.nyu.edu/dss/feed/)
