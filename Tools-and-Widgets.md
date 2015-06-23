@@ -7,6 +7,7 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 3. [Library Classes](#library-classes)
 4. [LibGuides](#libguides)
 5. [LibAnswers](#libanswers)
+6. [Live Whale Events](#live-whale-events)
 
 ## BobCat embeddable search widget
 
@@ -244,3 +245,6 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 ### Related Links
 
 - [LibAnswers](http://support.springshare.com/libanswers/apiwidgets)
+
+# Live Whale Events
+
