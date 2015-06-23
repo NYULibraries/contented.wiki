@@ -1,16 +1,17 @@
 *[This is a work in progress]*
 
 # Table of Contents
-1. [Rooms](#rooms)
-2. [Privileges Guide](#privileges-guide)
-3. [Library Hours](#library-hours)
-4. [LibGuides](#libguides)
-5. [Library Classes](#library-classes)
-6. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
-7. [BobCat Persistent Linking and Searching](#bobcat-persistent-linking-and-searching)
-8. [Aleph](#aleph)
-9. [Primo](#primo)
-10. [Libraryh3lp](#libraryh3lp)
+1.  [Rooms](#rooms)
+2.  [Privileges Guide](#privileges-guide)
+3.  [Library Hours](#library-hours)
+4.  [LibGuides](#libguides)
+5.  [Library Classes](#LibAnswers)
+5.  [LibAnswers](#library-classes)
+7.  [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
+8.  [BobCat Persistent Linking and Searching](#bobcat-persistent-linking-and-searching)
+9.  [Aleph](#aleph)
+10. [Primo](#primo)
+11. [Libraryh3lp](#libraryh3lp)
 
 # Rooms
 
