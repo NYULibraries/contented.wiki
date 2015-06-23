@@ -1,5 +1,3 @@
-*[This is a work in progress]*
-
 All the API's used by us and also provided as a service by the library for other applications or maybe users looking to incorporate the libraries data.
 
 # Table of Contents
