@@ -321,4 +321,24 @@ There are no widgets so their is no styling option. Have to construct our own ca
 
 # Twitter
 
-# LibrarH3lp
+### API output
+
+#### Option: `URL`
+
+##### Example
+
+### Styling options
+
+### Related Links
+
+# LibraryH3lp
+
+### API output
+
+#### Option: `URL`
+
+##### Example
+
+### Styling options
+
+### Related Links
