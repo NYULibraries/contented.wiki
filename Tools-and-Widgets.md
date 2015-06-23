@@ -206,11 +206,15 @@ CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header 
 
 ### API output
 
-#### Option: `JavaScript`,`URL`,`IFrame`
+[FAQ's](http://nyu.beta.libanswers.com)
+
+#### Option: `JavaScript`,`URL`
 
 ##### Example
 
 ### Styling options
+
+The CSS of all these widgets is editable and you’ll see an edit CSS pane when you are making the widgets.
 
 ### Related Links
 
