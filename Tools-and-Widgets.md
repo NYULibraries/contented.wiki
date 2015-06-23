@@ -9,6 +9,8 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 5. [LibAnswers](#libanswers)
 6. [Live Whale Events](#live-whale-events)
 7. [WordPress Blog](#wordpress-blog)
+8. [Twitter](#twitter)
+9. [LibraryH3lp](#libraryh3lp)
 
 ## BobCat embeddable search widget
 
@@ -249,6 +251,8 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 
 # Live Whale Events
 
+It is the CMS that NYU as a univerisity uses and it has an events specific page. Live Whale can ingest events from other places using an I-Cal or RSS feed. Hence we can grab all our events from different sources like LibCal or Google Calendar and tag them appropriately and put them in Live Whale to create one common source. Tagging is the one thing we control completely in this system.
+
 ### API output
 
 [NYU Libraries Events](https://events.nyu.edu/#view/all/group/nyu-libraries)
@@ -282,6 +286,30 @@ All Blogs have an RSS feed for subscription so the idea is to pull those feeds u
 
 ##### Example
 
+```
+GET: Feed URL for e.g. https://wp.nyu.edu/dss/feed/
+
+<guid isPermaLink="false">http://wp.nyu.edu/dss/2015/05/29/auto-draft-160/</guid>
+    <description><![CDATA[We storified our tweets for this one. This workshop was part of the spring 2015 Polonsky Foundation Graduate Student Workshops in Digital Humanities: Tools and Methods. Visit the NYU Libraries Digital Scholarship Services website and blog to learn about our services. To contact us, fill out our appointment request form or email us atdigital.scholarship@nyu.edu. We look [&#8230;]]]></description>
+        <content:encoded><![CDATA[<p style="text-align: left">We <a title="Dennis Tenen's DH DevOps: Core Skills and Foundations" href="https://storify.com/nyu_ds/nyu-grad-student-workshop" target="_blank">storified our tweets for this one</a>.</p>
+<hr />
+<p style="text-align: left">This workshop was part of the <a title="spring 2015 Polonsky graduate student workshops" href="https://wp.nyu.edu/dss/2015/01/06/spring-workshops-in-digital-humanities/">spring 2015 Polonsky Foundation Graduate Student Workshops in Digital Humanities: Tools and Methods</a>. Visit the NYU Libraries <a title="NYU Libraries Digital Scholarship Services" href="http://library.nyu.edu/research/dss/">Digital Scholarship Services website</a> and <a title="Digital Scholarship Services blog" href="http://wp.nyu.edu/dss/">blog</a> to learn about our services. To contact us, fill out our <a title="Make an appointment with Digital Scholarship Services" href="http://library.nyu.edu/research/dss/contact.html">appointment request form</a> or email us at<a href="mailto:digital.scholarship@nyu.edu">digital.scholarship@nyu.edu</a>. We look forward to helping you with your digital projects.</p>
+]]></content:encoded>
+      <wfw:commentRss>https://wp.nyu.edu/dss/2015/05/29/dh-devops-2015/feed/</wfw:commentRss>
+    <slash:comments>0</slash:comments>
+    </item>
+    <item>
+    <title>Recap of the DH101 Workshop by Miriam Posner</title>
+    <link>https://wp.nyu.edu/dss/2015/05/27/dh101-2015/</link>
+    <comments>https://wp.nyu.edu/dss/2015/05/27/dh101-2015/#comments</comments>
+    <pubDate>Wed, 27 May 2015 13:54:13 +0000</pubDate>
+    <dc:creator><![CDATA[Jennifer Vinopal]]></dc:creator>
+        <category><![CDATA[Digital Humanities]]></category>
+    <category><![CDATA[Digital Scholarship]]></category>
+    <category><![CDATA[Tools]]></category>
+
+```
+
 ### Styling options
 
 There are no widgets so their is no styling option. Have to construct our own calendar view and feed events into that.
@@ -290,3 +318,7 @@ There are no widgets so their is no styling option. Have to construct our own ca
 
 - [Jsapi](https://developers.google.com/feed/v1/devguide)
 - [Digital Studio Blog Feed](https://wp.nyu.edu/dss/feed/)
+
+# Twitter
+
+# LibrarH3lp
