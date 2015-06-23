@@ -4,7 +4,7 @@
 
 [[Cloud Services]]
 
-[[APIs]]
+[[Libraries APIs]]
 
 [[Tools and Widgets]]
 
