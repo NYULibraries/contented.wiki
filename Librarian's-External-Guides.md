@@ -30,7 +30,7 @@ The steps are quite easy and the only thing needed from a Librarian is a alphanu
 ### Developer's Ingesting
 ###### OPTIONS : `JSON`, `ATOM`
 
-Unfortunately their is no RSS feed provided by Zotero for User Libraries so we'll have to stick with JSON or ATOM feed. 
+It's API requires OAuth 2.0 authentication. So the only way to grab the data is via a feed. Unfortunately their is no RSS feed provided by Zotero for User Libraries so we'll have to stick with JSON or ATOM feed. 
 
 **Example : Get a User's Library Feed (ATOM)**
 ```
@@ -155,13 +155,45 @@ GET: https://api.zotero.org/users/713585/items?key=BEhamMDP9SjuewuaagmMV3xi
 
 ## RefWorks
 
-RefWorks is an online research management, writing and collaboration tool. It is designed to easily gather, manage, store and share all types of information, as well as generate citations and bibliographies. 
+RefWorks is an online research management, writing and collaboration tool. It is designed to easily gather, manage, store and share all types of information, as well as generate citations and bibliographies. RefWorks API exposes the majority of RefWorks functionality in a REST format. The API is can handle a to of functionality but it works on the back-end hence it cannot be used by us.
 
 ### Librarian's Feed Tutorial
 
+Librarians need to share a specific folder and not the entire database. All the Guides that they want to share need to go into that folder.
+
+- Create a folder using the top ```New Folder``` Button.
+- Add Guides to that folder.
+- Click on ```Organize & Share Folders```.
+- Click on the folder with a right arrow icon in the row where that folder is.
+- A new window pane opens up with a text box containing a URL link.
+- We need that URL to get the RSS feed.
 
 ### Developer's Ingesting
 ###### OPTIONS : `RSS`
+RefWorks API requires authentication via OAuth 2.0 and it doesn't provide us with any any widget so the preferred way of ingestion is RSS.
+
+**Example : Get a User's References Feed (RSS)**
+
+```
+GET: http://www.refworks.com/refshare/?site=010331135918800000/RWWS2A1108168/099821207281963000&rss
+
+<item rdf:about="http://www.refworks.com/refshare?site=010331135918800000/RWWS2A1108168/099821207281963000&amp;rn=761">
+<title><![CDATA[Music as torture/Music as weapon]]></title>
+<dc:creator><![CDATA[Cusick,Suzanne]]></dc:creator>
+<prism:publicationName><![CDATA[Revista Transcultural de MÃºsica]]></prism:publicationName> 
+<refworks:rwtype><![CDATA[Journal Article]]></refworks:rwtype>
+<prism:volume><![CDATA[10]]></prism:volume> 
+<refworks:created><![CDATA[5/27/2008 10:03:53 PM GMT ]]></refworks:created>
+<refworks:modified><![CDATA[5/27/2008 10:03:53 PM GMT ]]></refworks:modified><link>http://www.refworks.com/refshare?site=010331135918800000/RWWS2A1108168/099821207281963000&amp;rn=761</link>
+<refworks:FD><![CDATA[December]]></refworks:FD>
+<refworks:id><![CDATA[761]]></refworks:id>
+<refworks:ul><![CDATA[http://www.sibetrans.com/trans/trans10/cusick_eng.htm]]></refworks:ul>
+<refworks:jo><![CDATA[Trans]]></refworks:jo>Anonymous 
+<refworks:ol><![CDATA[Unknown(0)]]></refworks:ol>
+<refworks:sr><![CDATA[Electronic(1)]]></refworks:sr>
+<refworks:YR><![CDATA[2006]]></refworks:YR></item>
+
+```
 
 #### Related Links
 
@@ -170,6 +202,7 @@ RefWorks is an online research management, writing and collaboration tool. It is
 - [RefWorks RSS Feed](http://www.refworks.com/rwathens/help/RSS_Feeds.htm)
 
 ## Google Scholar
+
 ### Librarian's Feed Tutorial
 
 
