@@ -24,7 +24,6 @@ The steps are quite easy and the only thing needed from a Librarian is a alphanu
 - Click on ```Manage all access keys```.
 - You'll see the Name and the ```key``` in a tabular format. 
 - Please provide us that key.
-
 - After adding guides into your library.
 - Click on the big 
 
