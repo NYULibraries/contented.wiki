@@ -14,7 +14,7 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 
 ### Developer's options for ingesting Feed
 
-#### OPTIONS : `JSON`, `ATOM`
+###### OPTIONS : `JSON`, `ATOM`
 
 #### Related Links
 - 
