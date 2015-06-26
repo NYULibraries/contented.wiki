@@ -15,6 +15,7 @@ Zotero is a research tool that automatically senses content in your web browser 
 
 The steps are quite easy and the only thing needed from a Librarian is a alphanumeric key.
 
+- After adding guides into your library.
 - Go to ```The Library``` Tab.
 - Click on the ```Subscribe to this feed``` link.
 - You can put in any name for ```key Description```.
@@ -24,8 +25,6 @@ The steps are quite easy and the only thing needed from a Librarian is a alphanu
 - Click on ```Manage all access keys```.
 - You'll see the Name and the ```key``` in a tabular format. 
 - Please provide us that key.
-- After adding guides into your library.
-- Click on the big 
 
 
 ### Developer's Ingesting
