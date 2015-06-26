@@ -4,8 +4,8 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 
 # Table of Contents
 1.  [Zotero](#zotero)
-2.  [Privileges Guide](#privileges-guide)
-3.  [Library Hours](#library-hours)
+2.  [RefWorks](#refworks)
+3.  [Google Scholar](#google-scholar)
 
 ## Zotero
 
@@ -18,4 +18,23 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 
 #### Related Links
 - 
+## RefWorks
+### Librarian's Feed Tutorial
 
+
+### Developer's Ingesting
+
+###### OPTIONS : `JSON`, `ATOM`
+
+#### Related Links
+- 
+## Google Scholar
+### Librarian's Feed Tutorial
+
+
+### Developer's Ingesting
+
+###### OPTIONS : `JSON`, `ATOM`
+
+#### Related Links
+- 
