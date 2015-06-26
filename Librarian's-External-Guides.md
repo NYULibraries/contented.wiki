@@ -9,7 +9,24 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 
 ## Zotero
 
+Zotero is a research tool that automatically senses content in your web browser and it to your personal library. You can add PDFs, images, audio and video files, snapshots of web pages, and really anything else. Zotero automatically indexes the full-text content of your library. Zotero is highly preferred because it has an application interface and cloud service. It has a great user-interface for a librarian. It has a extensive libraries and even 3rd-party open source tools for development purposes.
+
 ### Librarian's Feed Tutorial
+
+The steps are quite easy and the only thing needed from a Librarian is a alphanumeric key.
+
+- Go to ```The Library``` Tab.
+- Click on the ```Subscribe to this feed``` link.
+- You can put in any name for ```key Description```.
+- The default permissions provided are good enough but you can edit them.
+- Click on ```Save Key```.
+- Go Back a page in your browser and you'll get the same screen as before.
+- Click on ```Manage all access keys```.
+- You'll see the Name and the ```key``` in a tabular format. 
+- Please provide us that key.
+
+- After adding guides into your library.
+- Click on the big 
 
 
 ### Developer's Ingesting
