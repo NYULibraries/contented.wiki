@@ -202,12 +202,14 @@ GET: http://www.refworks.com/refshare/?site=010331135918800000/RWWS2A1108168/099
 - [RefWorks RSS Feed](http://www.refworks.com/rwathens/help/RSS_Feeds.htm)
 
 ## Google Scholar
+There is no Google scholar API at-least not a straightforward one. And we need one that works on front-end javascript for automatic updates.
 
 ### Librarian's Feed Tutorial
 
-
 ### Developer's Ingesting
-
-###### OPTIONS : `JSON`, `ATOM`
+###### OPTIONS : ``
 
 #### Related Links
+- [Towards Google Scholar API](http://wowter.net/2014/02/26/towards-google-scholar-api/)
+- [Why doesnt Google have an official API for Google Scholar](http://www.quora.com/Why-doesnt-Google-have-an-official-API-for-Google-Scholar)
+- [External Google Scholar script]( https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
