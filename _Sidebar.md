@@ -9,3 +9,5 @@
 [[Tools and Widgets]]
 
 [[Style Guide]]
+
+[[Librarian's External Guides]]
