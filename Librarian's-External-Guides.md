@@ -17,7 +17,6 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 ###### OPTIONS : `JSON`, `ATOM`
 
 #### Related Links
-- 
 ## RefWorks
 ### Librarian's Feed Tutorial
 
@@ -27,7 +26,6 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 ###### OPTIONS : `JSON`, `ATOM`
 
 #### Related Links
-- 
 ## Google Scholar
 ### Librarian's Feed Tutorial
 
@@ -37,4 +35,3 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 ###### OPTIONS : `JSON`, `ATOM`
 
 #### Related Links
-- 
