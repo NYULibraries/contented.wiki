@@ -32,11 +32,121 @@ The steps are quite easy and the only thing needed from a Librarian is a alphanu
 
 Unfortunately their is no RSS feed provided by Zotero for User Libraries so we'll have to stick with JSON or ATOM feed. 
 
-*Example : Get a User's Library Feed*
+**Example : Get a User's Library Feed (ATOM)**
+```
+GET: https://api.zotero.org/users/713585/items/top?v=1&key=BEhamMDP9SjuewuaagmMV3xi
+
+<entry>
+    <title>Stochastic linear programming models, theory, and computation</title>
+    <author>
+      <name>nadaleen</name>
+      <uri>http://zotero.org/users/713585</uri>
+    </author>
+    <id>http://zotero.org/nadaleen/items/MABQ3BKV</id>
+    <published>2012-05-23T13:34:29Z</published>
+    <updated>2012-05-23T13:34:29Z</updated>
+    <link rel="self" type="application/atom+xml" href="https://api.zotero.org/users/713585/items/MABQ3BKV"/>
+    <link rel="alternate" type="text/html" href="https://www.zotero.org/nadaleen/items/MABQ3BKV"/>
+    <zapi:key>MABQ3BKV</zapi:key>
+    <zapi:version>1</zapi:version>
+    <zapi:itemType>book</zapi:itemType>
+    <zapi:creatorSummary>Kall</zapi:creatorSummary>
+    <zapi:numChildren>1</zapi:numChildren>
+    <zapi:numTags>0</zapi:numTags>
+    <content zapi:type="html" type="xhtml">
+      <div xmlns="http://www.w3.org/1999/xhtml">
+        <table>
+          <tr class="itemType">
+            <th style="text-align: right">Type</th>
+            <td>Book</td>
+          </tr>
+          <tr class="creator">
+            <th style="text-align: right">Author</th>
+            <td>Peter Kall</td>
+          </tr>
+          <tr class="place">
+            <th style="text-align: right">Place</th>
+            <td>New York</td>
+          </tr>
+          <tr class="publisher">
+            <th style="text-align: right">Publisher</th>
+            <td>Springer Science</td>
+          </tr>
+          <tr class="ISBN">
+            <th style="text-align: right">ISBN</th>
+            <td>0387233857</td>
+          </tr>
+          <tr class="numPages">
+            <th style="text-align: right"># of Pages</th>
+            <td>398</td>
+          </tr>
+        </table>
+      </div>
+    </content>
+  </entry>
+```
+**Example : Get a User's Library Feed (JSON)**
+```
+GET: https://api.zotero.org/users/713585/items?key=BEhamMDP9SjuewuaagmMV3xi
+
+{
+        "key": "ABCD2345",
+        "version": 1,
+        "library": {
+            "type": "user",
+            "id": 713585,
+            "name": "nadaleen",
+            "links": {
+                "alternate": {
+                    "href": "https://www.zotero.org/nadaleen",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "https://api.zotero.org/users/713585/items/ABCD2345",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/nadaleen/items/ABCD2345",
+                "type": "text/html"
+            }
+        },
+        "meta": {
+            "creatorSummary": "Center for History and New Media",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "ABCD2345",
+            "version": 1,
+            "itemType": "webpage",
+            "title": "Zotero Quick Start Guide",
+            "creators": [
+                {
+                    "creatorType": "author",
+                    "name": "Center for History and New Media"
+                }
+            ],
+            "abstractNote": "",
+            "websiteTitle": "",
+            "websiteType": "",
+            "date": "",
+            "shortTitle": "",
+            "url": "http://zotero.org/support/quick_start_guide",
+            "accessDate": "",
+            "language": "",
+            "rights": "",
+            "extra": "",
+            "dateAdded": "2011-08-22T16:21:45Z",
+            "dateModified": "2011-08-22T16:21:45Z",
+            "tags": [],
+            "collections": [],
+            "relations": {}
+        }
+    }
 ```
 
-
-```
 #### Related Links
 ## RefWorks
 ### Librarian's Feed Tutorial
