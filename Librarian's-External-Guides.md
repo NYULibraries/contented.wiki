@@ -28,16 +28,21 @@ The steps are quite easy and the only thing needed from a Librarian is a alphanu
 
 
 ### Developer's Ingesting
-
 ###### OPTIONS : `JSON`, `ATOM`
 
+Unfortunately their is no RSS feed provided by Zotero for User Libraries so we'll have to stick with JSON or ATOM feed. 
+
+*Example : Get a User's Library Feed*
+```
+
+
+```
 #### Related Links
 ## RefWorks
 ### Librarian's Feed Tutorial
 
 
 ### Developer's Ingesting
-
 ###### OPTIONS : `JSON`, `ATOM`
 
 #### Related Links
