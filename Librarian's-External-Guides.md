@@ -154,13 +154,21 @@ GET: https://api.zotero.org/users/713585/items?key=BEhamMDP9SjuewuaagmMV3xi
 - [Nadaleen's Blog](https://api.zotero.org/users/713585/items/top?v=1&key=BEhamMDP9SjuewuaagmMV3xi)
 
 ## RefWorks
+
+RefWorks is an online research management, writing and collaboration tool. It is designed to easily gather, manage, store and share all types of information, as well as generate citations and bibliographies. 
+
 ### Librarian's Feed Tutorial
 
 
 ### Developer's Ingesting
-###### OPTIONS : `JSON`, `ATOM`
+###### OPTIONS : `RSS`
 
 #### Related Links
+
+- [RefWorks Tutorials](https://www.refworks.com/tutorial/)
+- [RefWorks Share a Folder](https://www.refworks.com/rwsingle/help/Sharing_your_Database.htm)
+- [RefWorks RSS Feed](http://www.refworks.com/rwathens/help/RSS_Feeds.htm)
+
 ## Google Scholar
 ### Librarian's Feed Tutorial
 
