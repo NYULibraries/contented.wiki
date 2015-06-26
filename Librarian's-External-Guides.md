@@ -9,10 +9,10 @@ This wiki page is a detailed tutorial of how each individual librarian will crea
 
 ## Zotero
 
-### Librarian's Guide to create a Feed
+### Librarian's Feed Tutorial
 
 
-### Developer's options for ingesting Feed
+### Developer's Ingesting
 
 ###### OPTIONS : `JSON`, `ATOM`
 
