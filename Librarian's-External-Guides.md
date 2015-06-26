@@ -148,6 +148,11 @@ GET: https://api.zotero.org/users/713585/items?key=BEhamMDP9SjuewuaagmMV3xi
 ```
 
 #### Related Links
+
+- [Zotero](https://www.zotero.org/)
+- [Zotero Support](https://www.zotero.org/support/)
+- [Nadaleen's Blog](https://api.zotero.org/users/713585/items/top?v=1&key=BEhamMDP9SjuewuaagmMV3xi)
+
 ## RefWorks
 ### Librarian's Feed Tutorial
 
