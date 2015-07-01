@@ -16,8 +16,6 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 
 Allows us to embed the tabbed search box of the Libraries' central search interface, BobCat. The configuration is central and so the various sites using this widget will not have to individually update their embed when the central config is updated.
 
-### For: Searching the Libraries' catalog
-
 ### API output
 
 #### Option: `JavaScript`
@@ -26,7 +24,7 @@ This is the best option for the NYU Libraries website. Since we use a static pag
 
 ##### Example
 
-###### Output
+###### Code
 
 ```
 <script type="text/javascript" charset="utf-8" src="https://web1.library.nyu.edu/bobcat/embed?disp_select_view=NYU&disp_default_tab=all&disp_show_limit_to=true&disp_embed_css=true&format=embed_html_js"></script><noscript><a href="https://web1.library.nyu.edu/bobcat/embed?disp_select_view=NYU&disp_default_tab=all&disp_show_limit_to=true&disp_embed_css=true">Bobcat Embedded Search Box</a></noscript>
