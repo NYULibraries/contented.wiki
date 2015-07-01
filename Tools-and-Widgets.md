@@ -1,8 +1,7 @@
 This page briefly describes tools and widgets to be used within the NYU Libraries website, some are also further detailed on the [[Libraries APIs]] page.
 
-
 # Table of Contents
-1. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-snippets)
+1. [BobCat Embeddable Search Snippets](#bobcat-embeddable-search-widget)
 2. [Library Hours](#library-hours)
 3. [Library Classes](#library-classes)
 4. [LibGuides](#libguides)
@@ -63,67 +62,67 @@ Number of months to Import : 3
 Html Div to display : "Hours"
 
 ```
-<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script> 
-<link href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet"> 
-<script src="//netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script> 
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script>
+<link href="//netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet">
+<script src="//netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script>
 <script src="//maps.google.com/maps/api/js?sensor=false"></script>
-<script src="//api3.libcal.com/js/hours_full.js?002"></script> 
-<div id="Hours"></div> 
+<script src="//api3.libcal.com/js/hours_full.js?002"></script>
+<div id="Hours"></div>
 <script>
-$(function(){ 
-var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, months: 3 }); 
+$(function(){
+var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, months: 3 });
 });
-</script> 
+</script>
 
 <!-- Please note: The following styles are optional, feel free to modify! //-->
 <style>
-.s-lc-fhw-map { border:1px solid #ccc; width: 750px; height: 300px; } 
+.s-lc-fhw-map { border:1px solid #ccc; width: 750px; height: 300px; }
 .s-lc-fhw-pills { padding: 10px 0px; }
 /*week*/
 .s-lc-whw thead { background-color: #F5F5F5; }
 .s-lc-whw-head-date { color: #999; }
 .s-lc-whw-today-h {  background-color: #ddd; }
-.s-lc-whw-today { background-color: #F5F5F5; } 
+.s-lc-whw-today { background-color: #F5F5F5; }
 .s-lc-whw-bh { text-align: right; white-space: nowrap; }
 .s-lc-whw-locname { font-weight: bold;}
 .s-lc-whw-sublocname{ padding-left: 10px!important; }
 .s-lc-whw-footnote { color: #555; font-size: 80%; }
-.s-lc-whw-footnote td:hover { background-color:#fff!important;} 
+.s-lc-whw-footnote td:hover { background-color:#fff!important;}
 /*month*/
-.s-lc-mhw-tb { width: 100%; border: 1px solid #ddd; border-collapse: collapse; border-spacing: 0; } 
-.s-lc-mhw-tb th, .s-lc-mhw-tb td { border: 1px solid #ddd; vertical-align: top; } 
-.s-lc-mhw-tb thead { background-color: #F5F5F5; } 
-.s-lc-mhw-header { text-align: center; } 
-.s-lc-mhw-header-date { text-align: center; display: inline-block; margin-top: 5px; font-size: 130%; } 
-.s-lc-mhw-days td { text-align: center; font-weight: bold; min-width: 14.28%; max-width: 14.28%; width: 14.28%;} 
-.s-lc-mhw-day-l { color: #555; text-align: right; padding: 2px; font-size: 11px; } 
-.s-lc-mhw-cells { height: 50px; } 
-.s-lc-mhw-fnc { color: #555; } 
-.s-lc-mhw-loc { font-size: 11px; padding: 2px; border-radius: 4px; margin-bottom: 1px; color: #fff;  } 
-.s-lc-mhw-subloc { margin-left: 5px;} 
+.s-lc-mhw-tb { width: 100%; border: 1px solid #ddd; border-collapse: collapse; border-spacing: 0; }
+.s-lc-mhw-tb th, .s-lc-mhw-tb td { border: 1px solid #ddd; vertical-align: top; }
+.s-lc-mhw-tb thead { background-color: #F5F5F5; }
+.s-lc-mhw-header { text-align: center; }
+.s-lc-mhw-header-date { text-align: center; display: inline-block; margin-top: 5px; font-size: 130%; }
+.s-lc-mhw-days td { text-align: center; font-weight: bold; min-width: 14.28%; max-width: 14.28%; width: 14.28%;}
+.s-lc-mhw-day-l { color: #555; text-align: right; padding: 2px; font-size: 11px; }
+.s-lc-mhw-cells { height: 50px; }
+.s-lc-mhw-fnc { color: #555; }
+.s-lc-mhw-loc { font-size: 11px; padding: 2px; border-radius: 4px; margin-bottom: 1px; color: #fff;  }
+.s-lc-mhw-subloc { margin-left: 5px;}
 .s-lc-mhw-footnote-cal { font-size: 86%;}
 .loc_978 { background-color: #000000; } .lib_978 { border-left: 5px solid #000000 }
-.loc_1538 { background-color: #000000; } 
-.loc_1539 { background-color: #000000; } 
-.loc_988 { background-color: #000000; } 
-.loc_1531 { background-color: #000000; } 
-.loc_1533 { background-color: #000000; } 
-.loc_1529 { background-color: #000000; } 
-.loc_1530 { background-color: #000000; } 
-.loc_990 { background-color: #000000; } 
-.loc_1534 { background-color: #000000; } 
-.loc_991 { background-color: #000000; } 
-.loc_1532 { background-color: #000000; } 
-.loc_1535 { background-color: #000000; } 
-.loc_1536 { background-color: #000000; } 
-.loc_1537 { background-color: #000000; } 
+.loc_1538 { background-color: #000000; }
+.loc_1539 { background-color: #000000; }
+.loc_988 { background-color: #000000; }
+.loc_1531 { background-color: #000000; }
+.loc_1533 { background-color: #000000; }
+.loc_1529 { background-color: #000000; }
+.loc_1530 { background-color: #000000; }
+.loc_990 { background-color: #000000; }
+.loc_1534 { background-color: #000000; }
+.loc_991 { background-color: #000000; }
+.loc_1532 { background-color: #000000; }
+.loc_1535 { background-color: #000000; }
+.loc_1536 { background-color: #000000; }
+.loc_1537 { background-color: #000000; }
 .loc_1096 { background-color: #000000; } .lib_1096 { border-left: 5px solid #000000 }
 .loc_1395 { background-color: #000000; } .lib_1395 { border-left: 5px solid #000000 }
-.loc_1527 { background-color: #000000; } 
+.loc_1527 { background-color: #000000; }
 .loc_1100 { background-color: #000000; } .lib_1100 { border-left: 5px solid #000000 }
 .loc_1103 { background-color: #000000; } .lib_1103 { border-left: 5px solid #000000 }
 .loc_1105 { background-color: #000000; } .lib_1105 { border-left: 5px solid #000000 }
-.loc_1106 { background-color: #000000; } 
+.loc_1106 { background-color: #000000; }
 .loc_1528 { background-color: #000000; } .lib_1528 { border-left: 5px solid #000000 }
 </style>
 <div id = ""></div>
@@ -154,7 +153,7 @@ LibCal widgets for Calendar provide us with  3 main options.
 
 ##### Example
 
-The Calendar is an iframe element and it gives all the events listed in the calendar who's is passed in the 'cal_id' parameter. Also we can also filter according to the owners or in our case departments by passing the id of the department in the 'z' attribute. 
+The Calendar is an iframe element and it gives all the events listed in the calendar who's is passed in the 'cal_id' parameter. Also we can also filter according to the owners or in our case departments by passing the id of the department in the 'z' attribute.
 
 ```
 MiniCalendar
@@ -216,8 +215,8 @@ CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header 
 
 The API is extensive and includes the capability to segregating the FAQ’s using options like  search, categorize and tagging them.Their are 4 separate widgets and each one of them is crucial for full functionality of the system.
 
-  1. FAQ’s        :  lists all FAQ’s alongwith the category, tags, number of views and last updated. 
-  2. Topics 
+  1. FAQ’s        :  lists all FAQ’s alongwith the category, tags, number of views and last updated.
+  2. Topics
   3. Search Form  : Search text box not very effective but it’s still something.
   4. Question     : Question form that let’s anybody ask a question
 
@@ -240,7 +239,7 @@ FAQ's
 ```
 view at : [FAQ's](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1808)
 ```
-Topics 
+Topics
 
 <script src="//api2.libanswers.com/1.0/widgets/1809"></script>
 <div id="s-la-widget-1809"></div>
