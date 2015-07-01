@@ -24,11 +24,15 @@ This is the best option for the NYU Libraries website. Since we use a static pag
 
 ##### Example
 
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/bobcat.png)
+
 ###### Output
 
 ```
 <script type="text/javascript" charset="utf-8" src="https://web1.library.nyu.edu/bobcat/embed?disp_select_view=NYU&disp_default_tab=all&disp_show_limit_to=true&disp_embed_css=true&format=embed_html_js"></script><noscript><a href="https://web1.library.nyu.edu/bobcat/embed?disp_select_view=NYU&disp_default_tab=all&disp_show_limit_to=true&disp_embed_css=true">Bobcat Embedded Search Box</a></noscript>
 ```
+
+###### Screenshot
 
 ### Styling options
 
