@@ -24,8 +24,6 @@ This is the best option for the NYU Libraries website. Since we use a static pag
 
 ##### Example
 
-![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/bobcat.png)
-
 ###### Output
 
 ```
@@ -33,6 +31,8 @@ This is the best option for the NYU Libraries website. Since we use a static pag
 ```
 
 ###### Screenshot
+
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/bobcat.png)
 
 ### Styling options
 
