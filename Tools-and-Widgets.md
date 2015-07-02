@@ -82,6 +82,8 @@ $(function(){
 
 ![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/hours.png)
 
+###### [Link to live output](https://jsfiddle.net/73wqq1np/)
+
 ### Styling options
 
 The CSS that is generated can be tweaked to suit our needs so we don't have to change it in LibCal. Here is an example of the output CSS: [https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2](https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2).
