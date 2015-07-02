@@ -126,10 +126,10 @@ When we call a specific calendar it shows all the events in that calendar but we
 
 ###### Screenshot
 
-####### Full Calendar
+###### Full Calendar
 ![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/LibCal-FullCalendar.png)
 ###### [Link to live output Full Calendar](http://jsfiddle.net/g9024u80/)
-####### Mini Calendar
+###### Mini Calendar
 ![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/LibCal-MiniCalendar.png)
 ###### [Link to live output Mini Calendar](http://jsfiddle.net/1m922bto/)
 
