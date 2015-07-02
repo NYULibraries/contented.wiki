@@ -144,9 +144,9 @@ Libcal provides an edit CSS option in it's settings tab for mini and Full calend
 
 ## LibGuides
 
-LibGuides CMS is used by librarians to curate knowledge and share information by creating online Guides on any topic, subject, course, process, or anything. [LibGuides](http://nyu.beta.libguides.com) even hosts a website fot the library and in a broader perspective it gives us an idea of what its API and Widgets are capable of. LibGuides is LibApps most extensive tool and it has everything that one would need to create guides CMS, , E-Resesves, A-Z lists, multilingual tools, Staff Profile Pages (for referncing person with their guides).
+LibGuides CMS is used by librarians to curate knowledge and share information by creating online Guides on any topic, subject, course, process, or anything. [LibGuides](http://nyu.beta.libguides.com) even hosts a website for the library and in a broader perspective it gives us an idea of what its API and Widgets are capable of. LibGuides is LibApps most extensive tool and it has everything that one would need to create guides CMS, , E-Reserves, A-Z lists, multilingual tools, Staff Profile Pages (for referencing person with their guides).
 
-Using the widgets offered by LibGuides one can embed guides in thier web pages filtered by groups, subjects, accounts. There is also a search feature provided by LibGuides that enables us to search for similar text content through the guides and it can be embedded into a webpage via a widget. The other widgets offered by LibGuides just return a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes. As the guides cannot be viewed up on any other website but the one that LibGuides hosts; so on clicking the guide link it opens up in a new tab. This particular feature will come handy for redirects.
+Using the widgets offered by LibGuides one can embed guides in their web pages filtered by groups, subjects, accounts. There is also a search feature provided by LibGuides that enables us to search for similar text content through the guides and it can be embedded into a webpage via a widget. The other widgets offered by LibGuides just return a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes. As the guides cannot be viewed up on any other website but the one that LibGuides hosts; so on clicking the guide link it opens up in a new tab. This particular feature will come handy for redirects.
 
 The major drawback of LibGuides API or widget's is that it only returns a list of Guide names but not what's in the guide. Which means we can only show the guide by redirecting to the website hosted by LibGuides itself.
 
@@ -154,7 +154,7 @@ The LibGuides Widgets Reservoir provides us with the following options (the name
 
   1. Guides : Lists all Guides.
   2. A-Z List : Lists the A-Z List Database.
-  3. Users : Lists all the staff members regsitered in LibGuides.
+  3. Users : Lists all the staff members registered in LibGuides.
   4. Subjects
   5. Groups
   6. Tags
@@ -240,7 +240,7 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 
 # Live Whale Events
 
-It is the CMS that NYU as a univerisity uses and it has an events specific page. Live Whale can ingest events from other places using an I-Cal or RSS feed. Hence we can grab all our events from different sources like LibCal or Google Calendar and tag them appropriately and put them in Live Whale to create one common source. Tagging is the one thing we control completely in this system.
+It is the CMS that NYU as a university uses and it has an events specific page. Live Whale can ingest events from other places using an ICal or RSS feed. Hence we can grab all our events from different sources like LibCal or Google Calendar and tag them appropriately and put them in Live Whale to create one common source. Tagging is the one thing we control completely in this system.
 
 ### API output
 
