@@ -57,13 +57,13 @@ Libcal Hours widget gives us a grid-style view of hours in LibCal’s “librari
 
 ##### Example
 
-###### Code
-
 Where `iid` is the Library ID assigned by LibCal
 
 Number of months to Import : 3
 
 Html Div to display : "Hours"
+
+###### Code
 
 ```
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.js"></script>
@@ -117,19 +117,22 @@ Multiple calendars in LibCal have their own unique ID’s and we need to pass th
 
 When we call a specific calendar it shows all the events in that calendar but we need to filter those events according to departments. We can filter events with respect to departments according to the ‘owners’ (LibCal term for the person or group of people hosting the event)  which in our case is a department. We can accomplish that by passing the Department LibCal ID of the department (this is a unique department ID denoted to a department only in LibCal and not other LibApps applications) to the 'z' attribute of the code.
 
+*MiniCalendar*
+
 ###### Code
-
 ```
-MiniCalendar
-
 <iframe src="https://api3.libcal.com/embed_mini_calendar.php?mode=month&iid=1287&cal_id=1564&l=5&tar=0&h=450&c=&z=" style="border-width:0" width="180" height="450" frameborder="0" scrolling="no"></iframe>
-
 ```
 
 ###### Screenshot
 
+####### Full Calendar
 ![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/LibCal-FullCalendar.png)
+###### [Link to live output Full Calendar](http://jsfiddle.net/g9024u80/)
+####### Mini Calendar
 ![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/LibCal-MiniCalendar.png)
+###### [Link to live output Mini Calendar](http://jsfiddle.net/1m922bto/)
+
 
 ### Styling options
 
@@ -168,9 +171,10 @@ The LibGuides Widgets Reservoir provides us with the following options (the name
 
 ##### Example
 
-```
-GUIDES: Lists all Guides #1 in list above
+*GUIDES: Lists all Guides #1 in list above*
 
+###### Code
+```
 <script>
 springshare_widget_config_1435004512503 = { path: 'guides' };
 </script>
@@ -207,20 +211,24 @@ The API is extensive and includes the capability to segregating the FAQ’s usin
 
 Note: The numbers below are i.e. 1810 are created LibAnswers themselves
 
-```
-FAQ's
+*FAQ's*
+view at : [FAQ's](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1808)
 
+###### Code
+```
 <script src="//api2.libanswers.com/1.0/widgets/1810"></script>
 <div id="s-la-widget-1810"></div>
-```
-view at : [FAQ's](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1808)
-```
-Topics
 
+```
+
+*Topics*
+view at: [Topics](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1809)
+
+###### Code
+```
 <script src="//api2.libanswers.com/1.0/widgets/1809"></script>
 <div id="s-la-widget-1809"></div>
 ```
-view at: [Topics](http://nyu.beta.libanswers.com/widget_standalone.php?la_widget_id=1809)
 
 ### Styling options
 
