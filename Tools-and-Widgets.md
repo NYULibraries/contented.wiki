@@ -47,7 +47,9 @@ The JavaScript embed can be fully stylized with CSS. There is even an option to 
 
 ## Library Hours
 
-Gives us a Grid view for a the hours for all the libraries and departments. The grid can be made for a weekly view or the monthly view. Buttons are provided to show other months or weeks. LibCal Provides us the code for these widgets. But the one thing different about these widgets is that the CSS also needs to be copied in to our site not like the other widgets by LibCal.
+It is an elegant solution to a very esoteric problem. If anybody wants to display open and close hours for a workplace that is in multiple locations and has multiple departments and every department follows a different schedule on a static site then they would have to create some sort of database that would have to be CRUD based. That is the reason why LibCal Hours is very handy. It has a good interface at the back-end to input the opening and closing hours of the library. We can simply just grab that data via the widget or the API and display it on our site.
+
+Libcal Hours widget gives us a grid-style view of hours in LibCal’s “libraries” and “department” categories. The grid can be made for a weekly or monthly view or both with toggle options. This widget offers buttons to view past and future weeks or months. Please note that the hours widget(s) require the CSS to be copied into NYU Libraries website.
 
 ### API Output
 
@@ -55,7 +57,9 @@ Gives us a Grid view for a the hours for all the libraries and departments. The 
 
 ##### Example
 
-NYU University ID in springshare LibCal: 1287
+###### Code
+
+Where `iid` is the Library ID assigned by LibCal
 
 Number of months to Import : 3
 
@@ -70,68 +74,17 @@ Html Div to display : "Hours"
 <div id="Hours"></div>
 <script>
 $(function(){
-var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, months: 3 });
+  var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, months: 3 });
 });
 </script>
-
-<!-- Please note: The following styles are optional, feel free to modify! //-->
-<style>
-.s-lc-fhw-map { border:1px solid #ccc; width: 750px; height: 300px; }
-.s-lc-fhw-pills { padding: 10px 0px; }
-/*week*/
-.s-lc-whw thead { background-color: #F5F5F5; }
-.s-lc-whw-head-date { color: #999; }
-.s-lc-whw-today-h {  background-color: #ddd; }
-.s-lc-whw-today { background-color: #F5F5F5; }
-.s-lc-whw-bh { text-align: right; white-space: nowrap; }
-.s-lc-whw-locname { font-weight: bold;}
-.s-lc-whw-sublocname{ padding-left: 10px!important; }
-.s-lc-whw-footnote { color: #555; font-size: 80%; }
-.s-lc-whw-footnote td:hover { background-color:#fff!important;}
-/*month*/
-.s-lc-mhw-tb { width: 100%; border: 1px solid #ddd; border-collapse: collapse; border-spacing: 0; }
-.s-lc-mhw-tb th, .s-lc-mhw-tb td { border: 1px solid #ddd; vertical-align: top; }
-.s-lc-mhw-tb thead { background-color: #F5F5F5; }
-.s-lc-mhw-header { text-align: center; }
-.s-lc-mhw-header-date { text-align: center; display: inline-block; margin-top: 5px; font-size: 130%; }
-.s-lc-mhw-days td { text-align: center; font-weight: bold; min-width: 14.28%; max-width: 14.28%; width: 14.28%;}
-.s-lc-mhw-day-l { color: #555; text-align: right; padding: 2px; font-size: 11px; }
-.s-lc-mhw-cells { height: 50px; }
-.s-lc-mhw-fnc { color: #555; }
-.s-lc-mhw-loc { font-size: 11px; padding: 2px; border-radius: 4px; margin-bottom: 1px; color: #fff;  }
-.s-lc-mhw-subloc { margin-left: 5px;}
-.s-lc-mhw-footnote-cal { font-size: 86%;}
-.loc_978 { background-color: #000000; } .lib_978 { border-left: 5px solid #000000 }
-.loc_1538 { background-color: #000000; }
-.loc_1539 { background-color: #000000; }
-.loc_988 { background-color: #000000; }
-.loc_1531 { background-color: #000000; }
-.loc_1533 { background-color: #000000; }
-.loc_1529 { background-color: #000000; }
-.loc_1530 { background-color: #000000; }
-.loc_990 { background-color: #000000; }
-.loc_1534 { background-color: #000000; }
-.loc_991 { background-color: #000000; }
-.loc_1532 { background-color: #000000; }
-.loc_1535 { background-color: #000000; }
-.loc_1536 { background-color: #000000; }
-.loc_1537 { background-color: #000000; }
-.loc_1096 { background-color: #000000; } .lib_1096 { border-left: 5px solid #000000 }
-.loc_1395 { background-color: #000000; } .lib_1395 { border-left: 5px solid #000000 }
-.loc_1527 { background-color: #000000; }
-.loc_1100 { background-color: #000000; } .lib_1100 { border-left: 5px solid #000000 }
-.loc_1103 { background-color: #000000; } .lib_1103 { border-left: 5px solid #000000 }
-.loc_1105 { background-color: #000000; } .lib_1105 { border-left: 5px solid #000000 }
-.loc_1106 { background-color: #000000; }
-.loc_1528 { background-color: #000000; } .lib_1528 { border-left: 5px solid #000000 }
-</style>
-<div id = ""></div>
 ```
+###### Screenshot
+
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/hours.png)
 
 ### Styling options
 
-The CSS that is being copied in can be tweaked to suit our needs so we don't have to change it in LibCal.
-
+The CSS that is generated can be tweaked to suit our needs so we don't have to change it in LibCal. Here is an example of the output CSS: [https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2](https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2).
 
 ### Related Links
 
@@ -139,11 +92,15 @@ The CSS that is being copied in can be tweaked to suit our needs so we don't hav
 
 ## Library Classes
 
-LibCal widgets for Calendar provide us with  3 main options.
+LibCal is a web-based scheduling tool created by Springshare as part of their LibApps software suite.  LibCal is used by NYU Library departments to provide a calendar of and registration for library classes available to users. The LibCal widgets enable us to pull the library class data into the NYU Libraries’ website.
 
-  1. Full Calendar : Monthly view of all the events listed on their particular date.
-  2. Mini Calendar : Monthly Calendar(small) with the events listed below it.
-  3. List Events   : List Of events (filter: today, this week, next 2 weeks, month)
+We intend to pull the LibCal events data feed (specifically iCal feed) and import it to LiveWhale Calendar and use the LiveWhale data feed to display the classes. So, these widgets may not be used.
+
+LibCal offers 3 types of widgets, each with filterable options for data:
+
+  1. Full Calendar : Monthly view of all the events with event titles appearing on the date that they occur.
+  2. Mini Calendar : A smaller monthly view with the events listed below the calendar.
+  3. Lists : List of events with selections for: Upcoming Events (shows the next 5 upcoming events), Today's Events, Events this week, Events in the next 2 weeks,  Events in the next month.
 
 ### API output
 
@@ -153,7 +110,12 @@ LibCal widgets for Calendar provide us with  3 main options.
 
 ##### Example
 
-The Calendar is an iframe element and it gives all the events listed in the calendar who's is passed in the 'cal_id' parameter. Also we can also filter according to the owners or in our case departments by passing the id of the department in the 'z' attribute.
+The Calendar widget is an iframe element that displays all the events in a calendar.
+Multiple calendars in LibCal have their own unique ID’s and we need to pass that LibCal Calendar ID to  the 'cal_id' parameter in the code. For instance in the code below, the IFrame is specifically calling the ‘Library Classes’ Calendar from LibCal.
+
+When we call a specific calendar it shows all the events in that calendar but we need to filter those events according to departments. We can filter events with respect to departments according to the ‘owners’ (LibCal term for the person or group of people hosting the event)  which in our case is a department. We can accomplish that by passing the Department LibCal ID of the department (this is a unique department ID denoted to a department only in LibCal and not other LibApps applications) to the 'z' attribute of the code.
+
+###### Code
 
 ```
 MiniCalendar
@@ -161,6 +123,11 @@ MiniCalendar
 <iframe src="https://api3.libcal.com/embed_mini_calendar.php?mode=month&iid=1287&cal_id=1564&l=5&tar=0&h=450&c=&z=" style="border-width:0" width="180" height="450" frameborder="0" scrolling="no"></iframe>
 
 ```
+
+###### Screenshot
+
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/LibCal-FullCalendar.png)
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/LibCal-MiniCalendar.png)
 
 ### Styling options
 
@@ -172,7 +139,13 @@ Libcal provides an edit CSS option in it's settings tab for mini and Full calend
 
 ## LibGuides
 
-One of Libapps most extensive tools. We can embed all the guides in our pages filtered by groups, subjects, accounts eys. We can even embed search. We can limit the results and also list them according to published dates. We even have the option to open up in a new tab which will come in handy for redirects. The LibGuides Widgets Reservoir provides us with the following :
+LibGuides CMS is used by librarians to curate knowledge and share information by creating online Guides on any topic, subject, course, process, or anything. [LibGuides](http://nyu.beta.libguides.com) even hosts a website fot the library and in a broader perspective it gives us an idea of what its API and Widgets are capable of. LibGuides is LibApps most extensive tool and it has everything that one would need to create guides CMS, , E-Resesves, A-Z lists, multilingual tools, Staff Profile Pages (for referncing person with their guides).
+
+Using the widgets offered by LibGuides one can embed guides in thier web pages filtered by groups, subjects, accounts. There is also a search feature provided by LibGuides that enables us to search for similar text content through the guides and it can be embedded into a webpage via a widget. The other widgets offered by LibGuides just return a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes. As the guides cannot be viewed up on any other website but the one that LibGuides hosts; so on clicking the guide link it opens up in a new tab. This particular feature will come handy for redirects.
+
+The major drawback of LibGuides API or widget's is that it only returns a list of Guide names but not what's in the guide. Which means we can only show the guide by redirecting to the website hosted by LibGuides itself.
+
+The LibGuides Widgets Reservoir provides us with the following options (the name is self-explanatory of what kind of list of Guides is returned):
 
   1. Guides : Lists all Guides.
   2. A-Z List : Lists the A-Z List Database.
@@ -186,7 +159,7 @@ One of Libapps most extensive tools. We can embed all the guides in our pages fi
 
 ### API output
 
-[Guides](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817)
+[Guides for a list of Subjects](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817)i.e. #4 in the list above
 
 
 #### Option: `JavaScript`,`URL`,`IFrame`
@@ -194,7 +167,7 @@ One of Libapps most extensive tools. We can embed all the guides in our pages fi
 ##### Example
 
 ```
-GUIDES
+GUIDES: Lists all Guides #1 in list above
 
 <script>
 springshare_widget_config_1435004512503 = { path: 'guides' };
@@ -205,11 +178,12 @@ springshare_widget_config_1435004512503 = { path: 'guides' };
 ```
 ### Styling options
 
-CSS and even JavaScript is customizable via the Admin->Look & Feel page. Header has already been added.
+CSS and JavaScript are customizable via the Admin->Look & Feel page. The NYU Libraries Header has already been added and it is visible in the site hosted by [LibGuides](http://nyu.beta.libguides.com) itself.
 
 ### Related Links
 
-- [LibGuides](http://support.springshare.com/libguides/widgets)
+- [Libguides Hosted Site](http://nyu.beta.libguides.com)
+- [LibGuides Widgets](http://support.springshare.com/libguides/widgets)
 
 # LibAnswers
 
