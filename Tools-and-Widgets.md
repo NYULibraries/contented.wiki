@@ -47,7 +47,7 @@ The JavaScript embed can be fully stylized with CSS. There is even an option to 
 
 ## Library Hours
 
-It is an elegant solution to a very esoteric problem. If anybody wants to display open and close hours for a workplace that is in multiple locations and has multiple departments and every department follows a different schedule on a static site then they would have to create some sort of database that would have to be CRUD based. That is the reason why LibCal Hours is very handy. It has a good interface at the back-end to input the opening and closing hours of the library. We can simply just grab that data via the widget or the API and display it on our site.
+Display open and close hours for a workplace that is in multiple locations and has multiple departments and every department follows a different schedule on a static site. We can simply grab the data via the widget and display it on Library site.
 
 Libcal Hours widget gives us a grid-style view of hours in LibCal’s “libraries” and “department” categories. The grid can be made for a weekly or monthly view or both with toggle options. This widget offers buttons to view past and future weeks or months. Please note that the hours widget(s) require the CSS to be copied into NYU Libraries website.
 
@@ -146,7 +146,7 @@ Libcal provides an edit CSS option in it's settings tab for mini and Full calend
 
 LibGuides CMS is used by librarians to curate knowledge and share information by creating online Guides on any topic, subject, course, process, or anything. [LibGuides](http://nyu.beta.libguides.com) even hosts a website for the library and in a broader perspective it gives us an idea of what its API and Widgets are capable of. LibGuides is LibApps most extensive tool and it has everything that one would need to create guides CMS, , E-Reserves, A-Z lists, multilingual tools, Staff Profile Pages (for referencing person with their guides).
 
-Using the widgets offered by LibGuides one can embed guides in their web pages filtered by groups, subjects, accounts. There is also a search feature provided by LibGuides that enables us to search for similar text content through the guides and it can be embedded into a webpage via a widget. The other widgets offered by LibGuides just return a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes. As the guides cannot be viewed up on any other website but the one that LibGuides hosts; so on clicking the guide link it opens up in a new tab. This particular feature will come handy for redirects.
+LibGuides widgets can filter guides by groups, subjects, accounts. There is also a search feature provided that enables us to search for similar text content through the guides and it can be embedded into a webpage via the widget.LibGuides widgets just return a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes.
 
 The major drawback of LibGuides API or widget's is that it only returns a list of Guide names but not what's in the guide. Which means we can only show the guide by redirecting to the website hosted by LibGuides itself.
 
