@@ -94,7 +94,7 @@ The CSS that is generated can be tweaked to suit our needs so we don't have to c
 
 ## Library Classes
 
-LibCal is a web-based scheduling tool created by Springshare as part of their LibApps software suite.  LibCal is used by NYU Library departments to provide a calendar of and registration for library classes available to users. The LibCal widgets enable us to pull the library class data into the NYU Libraries’ website.
+LibCal is a web-based scheduling tool as part. LibCal is used by NYU Library departments to provide a calendar and registration forms for library classes available to users.
 
 We intend to pull the LibCal events data feed (specifically iCal feed) and import it to LiveWhale Calendar and use the LiveWhale data feed to display the classes. So, these widgets may not be used.
 
@@ -113,9 +113,9 @@ LibCal offers 3 types of widgets, each with filterable options for data:
 ##### Example
 
 The Calendar widget is an iframe element that displays all the events in a calendar.
-Multiple calendars in LibCal have their own unique ID’s and we need to pass that LibCal Calendar ID to  the 'cal_id' parameter in the code. For instance in the code below, the IFrame is specifically calling the ‘Library Classes’ Calendar from LibCal.
+Multiple calendars in LibCal have their own unique ID’s and we need to pass that LibCal Calendar ID to  the 'cal_id' parameter in the widget code.
 
-When we call a specific calendar it shows all the events in that calendar but we need to filter those events according to departments. We can filter events with respect to departments according to the ‘owners’ (LibCal term for the person or group of people hosting the event)  which in our case is a department. We can accomplish that by passing the Department LibCal ID of the department (this is a unique department ID denoted to a department only in LibCal and not other LibApps applications) to the 'z' attribute of the code.
+We can filter events with respect to departments according to the ‘owners’ (LibCal term for the person or group of people hosting the event)  which in our case is a department. We can accomplish that by passing the Department LibCal ID of the department (this is a unique department ID denoted to a department only in LibCal and not other LibApps applications) to the 'z' attribute of the code.
 
 *MiniCalendar*
 
