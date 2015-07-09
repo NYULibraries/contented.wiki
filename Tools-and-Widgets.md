@@ -8,8 +8,7 @@ This page briefly describes tools and widgets to be used within the NYU Librarie
 5. [LibAnswers](#libanswers)
 6. [Live Whale Events](#live-whale-events)
 7. [WordPress Blog](#wordpress-blog)
-8. [Twitter](#twitter)
-9. [LibraryH3lp](#libraryh3lp)
+8. [LibraryH3lp](#libraryh3lp)
 
 ## BobCat embeddable search widget
 
@@ -308,26 +307,32 @@ There are no widgets so their is no styling option. Have to construct our own ca
 - [Jsapi](https://developers.google.com/feed/v1/devguide)
 - [Digital Studio Blog Feed](https://wp.nyu.edu/dss/feed/)
 
-# Twitter
-
-### API output
-
-#### Option: `URL`
-
-##### Example
-
-### Styling options
-
-### Related Links
-
 # LibraryH3lp
 
+Widget that allows multiple librarians to receive chats from a website chat widget as well as text messages. It is mobile friendly hence, provides a very robust SMS gateway that gives you a dedicated phone number.
+
 ### API output
 
-#### Option: `URL`
+###### Screenshot
+
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/bobcat.png)
+
+#### Option: `IFRAME`, `URL`, `JavaScript`
 
 ##### Example
 
+See it in action on an active NYU Libraries website :
+  - [NYU Libraries LibraryH3lp](http://library.nyu.edu/ask/)
+  - [Bobcat LibraryH3lp](http://bobcat.library.nyu.edu/primo_library/libweb/action/search.do?vid=NYU)
+
 ### Styling options
 
+The CSS for the widget is customizable. For more detail. Please refer to this guide: [LibraryH3lp Widget Customization](https://docs.libraryh3lp.com/basic-widget-customization.html)
+
 ### Related Links
+
+- [LibraryH3lp Documentation](https://docs.libraryh3lp.com/whatis.html)
+- [Advanced Customization](https://docs.libraryh3lp.com/widget-branding-bgimage.html)
+- [LibraryH3lp Widget Customization](https://docs.libraryh3lp.com/basic-widget-customization.html)
+- [Widget Installation](https://docs.libraryh3lp.com/putting-widget-on-page.html)
+- [Mobile Features](https://docs.libraryh3lp.com/mobile.html)
