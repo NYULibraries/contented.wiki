@@ -315,7 +315,7 @@ Widget that allows multiple librarians to receive chats from a website chat widg
 
 ###### Screenshot
 
-![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/bobcat.png)
+![](https://raw.githubusercontent.com/wiki/NYULibraries/library.nyu.edu/images/libraryh3lp.png)
 
 #### Option: `IFRAME`, `URL`, `JavaScript`
 
