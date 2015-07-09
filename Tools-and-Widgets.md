@@ -310,6 +310,10 @@ There are no widgets so their is no styling option. Have to construct our own ca
 # LibraryH3lp
 
 Widget that allows multiple librarians to receive chats from a website chat widget as well as text messages. It is mobile friendly hence, provides a very robust SMS gateway that gives you a dedicated phone number.
+The widget can be displayed in 3 styles namely Embedded, Popup, Follow-Me. This display style can be chosen while creating or configuring the widget.
+For more on this visit:
+- [Configure Widget](https://docs.libraryh3lp.com/create-code-services.html)
+- [Widget Pop-up Installation](https://docs.libraryh3lp.com/which-widget.html)
 
 ### API output
 
@@ -331,6 +335,7 @@ The CSS for the widget is customizable. For more detail. Please refer to this gu
 
 ### Related Links
 
+- [Widget Pop-up Installation](https://docs.libraryh3lp.com/which-widget.html)
 - [LibraryH3lp Documentation](https://docs.libraryh3lp.com/whatis.html)
 - [Advanced Customization](https://docs.libraryh3lp.com/widget-branding-bgimage.html)
 - [LibraryH3lp Widget Customization](https://docs.libraryh3lp.com/basic-widget-customization.html)
