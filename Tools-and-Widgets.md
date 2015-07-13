@@ -343,7 +343,7 @@ The CSS for the widget is customizable. For more detail. Please refer to this gu
 - [Widget Installation](https://docs.libraryh3lp.com/putting-widget-on-page.html)
 - [Mobile Features](https://docs.libraryh3lp.com/mobile.html)
 
-# QuestionPoint Forms
+# QuestionPoint
 
 [Master form template for customization] (https://github.com/NYULibraries/forms/blob/master/master_form.html)
 
