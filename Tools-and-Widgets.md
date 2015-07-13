@@ -345,6 +345,8 @@ The CSS for the widget is customizable. For more detail. Please refer to this gu
 
 # QuestionPoint
 
-[Master form template for customization] (https://github.com/NYULibraries/forms/blob/master/master_form.html)
+[Current boilerplate form template for customization] (https://github.com/NYULibraries/forms/blob/master/master_form.html) - preconfigured with the required QP options.
+
+Example QP frontend, currently used for 'Ask-a-Librarian' form: <http://library.nyu.edu/ask/email.html>
 
 
