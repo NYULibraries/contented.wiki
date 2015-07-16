@@ -240,7 +240,11 @@ The CSS of all these widgets is editable and you’ll see an edit CSS pane when 
 
 # Live Whale Events
 
-It is the CMS that NYU as a university uses and it has an events specific page. Live Whale can ingest events from other places using an ICal or RSS feed. Hence we can grab all our events from different sources like LibCal or Google Calendar and tag them appropriately and put them in Live Whale to create one common source. Tagging is the one thing we control completely in this system.
+It is the CMS that NYU as a university uses and it has an events specific page. Live Whale can ingest events from other places using an ICal or RSS feed. Hence we can grab all our events from different sources like LibCal or Google Calendar and tag them appropriately and put them in Live Whale to create one common source. As Event Handlers we control Tags and Places. We can create, edit and delete any tags or places in the system.
+
+We intend to ingest these events into our site and we can grab them using the REST services provided by Live Whale. We can pull in specific events into specific pages by making the appropriate URI calls.
+For detailed Information on these URI calls:  [Live Whale Events URL Guidelines](https://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials/promote-your-events/using-feeds.html)
+For filtering by Places visit:  [Live Whale Events URL for Search and Location](https://livewhale.desk.com/customer/portal/articles/1456604-rss-and-ical?b_id=4256)
 
 ### API output
 
@@ -262,6 +266,7 @@ There are no widgets so their is no styling option. Have to construct our own ca
 
 - [Live Whale Events URL Guidelines](https://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials/promote-your-events/using-feeds.html)
 - [Event Tutorials](http://www.nyu.edu/employees/resources-and-services/media-and-communications/digital-communications/university-events-calendar/tutorials.html)
+- [Live Whale Events URL for Search and Location](https://livewhale.desk.com/customer/portal/articles/1456604-rss-and-ical?b_id=4256)
 
 Note : We only control Tags. Try not to put spaces in tags use '-'(hyphen) instead.
 
