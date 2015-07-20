@@ -47,9 +47,11 @@ The JavaScript embed can be fully stylized with CSS. There is even an option to 
 
 ## Library Hours
 
-Display open and close hours for a workplace that is in multiple locations and has multiple departments and every department follows a different schedule on a static site. We can simply grab the data via the widget and display it on Library site.
+Widget to display open and close hours for any differnt Libraries and their various departments. Each and every department can have their autonomous timings.
 
-Libcal Hours widget gives us a grid-style view of hours in LibCal’s “libraries” and “department” categories. The grid can be made for a weekly or monthly view or both with toggle options. This widget offers buttons to view past and future weeks or months. Please note that the hours widget(s) require the CSS to be copied into NYU Libraries website.
+Libcal Hours widget gives us a grid-style view of hours in LibCal’s “libraries” and “department” categories. The grid can be made for a weekly or monthly view or both. This widget offers buttons to view past and future weeks or months. Please note that the hours widget(s) require the CSS to be copied into NYU Libraries website.
+
+It also displays the Library location on Google Maps, if the Latitude and Longitude are set.
 
 ### API Output
 
@@ -86,7 +88,7 @@ $(function(){
 
 ### Styling options
 
-The CSS that is generated can be tweaked to suit our needs so we don't have to change it in LibCal. Here is an example of the output CSS: [https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2](https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2).
+The CSS that is generated and copied on library.nyu.edu can be tweaked to suit our needs so we don't have to change it in LibCal. Here is an example of the output CSS: [https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2](https://gist.github.com/barnabyalter/8c4a67eb179385ae7fe2).
 
 ### Related Links
 
@@ -94,7 +96,7 @@ The CSS that is generated can be tweaked to suit our needs so we don't have to c
 
 ## Library Classes
 
-LibCal is a web-based scheduling tool as part. LibCal is used by NYU Library departments to provide a calendar and registration forms for library classes available to users.
+LibCal is a web-based scheduling tool. It is used by NYU Library departments to provide calendars and registration forms for library classes available to users.
 
 We intend to pull the LibCal events data feed (specifically iCal feed) and import it to LiveWhale Calendar and use the LiveWhale data feed to display the classes. So, these widgets may not be used.
 
@@ -113,7 +115,7 @@ LibCal offers 3 types of widgets, each with filterable options for data:
 ##### Example
 
 The Calendar widget is an iframe element that displays all the events in a calendar.
-Multiple calendars in LibCal have their own unique ID’s and we need to pass that LibCal Calendar ID to  the 'cal_id' parameter in the widget code.
+Different calendars in LibCal have their own unique ID’s and you need to pass that LibCal Calendar ID to  the 'cal_id' parameter in the widget code.
 
 We can filter events with respect to departments according to the ‘owners’ (LibCal term for the person or group of people hosting the event)  which in our case is a department. We can accomplish that by passing the Department LibCal ID of the department (this is a unique department ID denoted to a department only in LibCal and not other LibApps applications) to the 'z' attribute of the code.
 
@@ -144,13 +146,13 @@ Libcal provides an edit CSS option in it's settings tab for mini and Full calend
 
 ## LibGuides
 
-LibGuides CMS is used by librarians to curate knowledge and share information by creating online Guides on any topic, subject, course, process, or anything. [LibGuides](http://nyu.beta.libguides.com) even hosts a website for the library and in a broader perspective it gives us an idea of what its API and Widgets are capable of. LibGuides is LibApps most extensive tool and it has everything that one would need to create guides CMS, , E-Reserves, A-Z lists, multilingual tools, Staff Profile Pages (for referencing person with their guides).
+LibGuides CMS is used by librarians to curate knowledge and share information by creating online Guides (Research Manual). [LibGuides](http://nyu.beta.libguides.com) even hosts a website for the library.
 
-LibGuides widgets can filter guides by groups, subjects, accounts. There is also a search feature provided that enables us to search for similar text content through the guides and it can be embedded into a webpage via the widget.LibGuides widgets just return a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes.
+LibGuides widgets can filter guides by groups, subjects, accounts. It has a search feature that enables us to search for similar text content through the guides and it can be embedded into a webpage. LibGuides widgets only returns a list of all the guides. These lists can be customized or filtered according to publication date, authors and other attributes.
 
-The major drawback of LibGuides API or widget's is that it only returns a list of Guide names but not what's in the guide. Which means we can only show the guide by redirecting to the website hosted by LibGuides itself.
+The major drawback of LibGuides API or widget's is that it only returns a list of Guide names but not the content in the guide. This means we can only display the internal content of the guide by redirecting to the website hosted by LibGuides itself.
 
-The LibGuides Widgets Reservoir provides us with the following options (the name is self-explanatory of what kind of list of Guides is returned):
+The LibGuides Widgets provides us with the following options (the name is self-explanatory of what kind of list of Guides is returned):
 
   1. Guides : Lists all Guides.
   2. A-Z List : Lists the A-Z List Database.
