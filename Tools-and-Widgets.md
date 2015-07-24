@@ -166,7 +166,7 @@ The LibGuides Widgets provides us with the following options (the name is self-e
 
 ### API output
 
-[Guides for a list of Subjects](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817)i.e. #4 in the list above
+[Guides for a list of Subjects](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817) i.e. #4 in the list above
 
 
 #### Option: `JavaScript`,`URL`,`IFrame`
