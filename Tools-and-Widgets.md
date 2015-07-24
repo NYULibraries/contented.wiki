@@ -47,7 +47,7 @@ The JavaScript embed can be fully stylized with CSS. There is even an option to 
 
 ## Library Hours
 
-Widget to display open and close hours for any differnt Libraries and their various departments. Each and every department can have their autonomous timings.
+Widget to display opening and closing hours for different Libraries and their various departments. Each library department can have their autonomous timings.
 
 Libcal Hours widget gives us a grid-style view of hours in LibCal’s “libraries” and “department” categories. The grid can be made for a weekly or monthly view or both. This widget offers buttons to view past and future weeks or months. Please note that the hours widget(s) require the CSS to be copied into NYU Libraries website.
 
