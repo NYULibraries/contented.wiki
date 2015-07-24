@@ -104,7 +104,7 @@ LibCal offers 3 types of widgets, each with filterable options for data:
 
   1. Full Calendar : Monthly view of all the events with event titles appearing on the date that they occur.
   2. Mini Calendar : A smaller monthly view with the events listed below the calendar.
-  3. Lists : List of events with selections for: Upcoming Events (shows the next 5 upcoming events), Today's Events, Events this week, Events in the next 2 weeks,  Events in the next month.
+  3. Lists : List of events with selections for: Upcoming Events (shows the next 5 upcoming events), Today's Events, Events this week, Events in the next 2 weeks, Events in the next month.
 
 ### API output
 
