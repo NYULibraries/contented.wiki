@@ -1,8 +1,12 @@
 # Coversions
 
+## Convert Script
+
 Converting the spreadsheet content to the markdown files is done via the bundle exec rake of the functions of the convert script.
 
 The convert script had to be made flexible in order to be changed by librarians. So the librarians have been given access to YAML files that contain the column names and the type of mark-down fields that those particular columns represent. It is mainly a kind of metadata and provides the code with the format of the spreadsheet and the formatting of the output YAML file.
+
+## Markdown files
 
 The Left part of the YAML file contains the column names and the other formatting of the YAML file. At the moment those columns have 3 types of values :-
 
@@ -11,6 +15,8 @@ The Left part of the YAML file contains the column names and the other formattin
 3  New Line :- These are line breaks that are injected into the markdown files for no implementaion reasons but just to increase readability.
 
 Note : All the names on the left side of the YAML file are unique. Even the new_line symbols have to be made unique by adding a different numerical after them.
+
+## Markdown fields
 
 The Right part of the YAML file contains the type of information that the column names or the right-side of the YAML provides. Type of information means the structure of information in the column :-
 
@@ -23,7 +29,7 @@ The Right part of the YAML file contains the type of information that the column
 Note : the block title have been harcoded to append the title if the column name is 'about'. So every sheet has an about column but departments and they are all appended with the title.
 
 
-### Example of a Markdown with all it's types of fields
+## Example of a Markdown with all it's types of fields
 
 In the example below the the fields an there format are :
 
@@ -31,7 +37,7 @@ In the example below the the fields an there format are :
 2. address : multi-line
 3. access  : list
 4. links   : instance
-5. About   : block
+5. about   : block
 
 
 ```
@@ -61,5 +67,12 @@ links:
 
 ```
 
+## Spreadsheet Guidelines
 
-The config/conversion YAML files follow a simple format
+Rules to be followed strictly :
+
+1.) The links for the worksheets in the spreadsheet are hard-coded. That is the number of the worksheet is directly fed into the URL and hence the worsheets cannot be re-ordered. Thier name is irrelevant. For instance departments is in worksheet 2 and locations are in worksheet 4 and henceforth.
+
+2.) The name of an element or the defining attribute of every worksheet is the 'title' column. At the moment every spreadsheet has a column. The name of the column 'title' must never be change and any other future spreadsheet must also have that column.
+
+3.) No checks have been placed in the code to ignore the discrepancy between the config/conversion YAML's and the spreadsheet. So if a column is removed or renamed in the spreadsheet and the required change is not made in those config YAML files then the code will return an error and the execution will stop. This is where the non-techie needs to figure out there mistake and update the YAML files.
