@@ -47,7 +47,7 @@ The JavaScript embed can be fully stylized with CSS. There is even an option to 
 
 ## Library Hours
 
-Widget to display open and close hours for any differnt Libraries and their various departments. Each and every department can have their autonomous timings.
+Widget to display opening and closing hours for different Libraries and their various departments. Each library department can have their autonomous timings.
 
 Libcal Hours widget gives us a grid-style view of hours in LibCal’s “libraries” and “department” categories. The grid can be made for a weekly or monthly view or both. This widget offers buttons to view past and future weeks or months. Please note that the hours widget(s) require the CSS to be copied into NYU Libraries website.
 
@@ -104,7 +104,7 @@ LibCal offers 3 types of widgets, each with filterable options for data:
 
   1. Full Calendar : Monthly view of all the events with event titles appearing on the date that they occur.
   2. Mini Calendar : A smaller monthly view with the events listed below the calendar.
-  3. Lists : List of events with selections for: Upcoming Events (shows the next 5 upcoming events), Today's Events, Events this week, Events in the next 2 weeks,  Events in the next month.
+  3. Lists : List of events with selections for: Upcoming Events (shows the next 5 upcoming events), Today's Events, Events this week, Events in the next 2 weeks, Events in the next month.
 
 ### API output
 
@@ -166,7 +166,7 @@ The LibGuides Widgets provides us with the following options (the name is self-e
 
 ### API output
 
-[Guides for a list of Subjects](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817)i.e. #4 in the list above
+[Guides for a list of Subjects](http://lgapi.libapps.com/widgets.php?site_id=873&widget_type=4&load_type=2&widget_embed_type=2&output_format=1&list_format=1&drop_text=Select+a+Subject...&sort_type=0&guide_published=1&show_guides=3&window_target=2&config_id=1435003259817) i.e. #4 in the list above
 
 
 #### Option: `JavaScript`,`URL`,`IFrame`
