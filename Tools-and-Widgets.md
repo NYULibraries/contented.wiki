@@ -59,7 +59,7 @@ It also displays the Library location on Google Maps, if the Latitude and Longit
 
 ##### Example
 
-Where `iid` is the Library ID assigned by LibCal
+Where `lid` is the Library ID assigned by LibCal
 
 Number of months to Import : 3
 
@@ -76,7 +76,7 @@ Html Div to display : "Hours"
 <div id="Hours"></div>
 <script>
 $(function(){
-  var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, months: 3 });
+  var hours = new $.LibCalHoursFull( $("#Hours"), { iid: 1287, lid: LIBRARY_ID, months: 3 });
 });
 </script>
 ```
