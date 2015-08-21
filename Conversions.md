@@ -20,7 +20,7 @@ Note : All the names on the left side of the YAML file are unique. Even the new_
 
 The Right part of the YAML file contains the type of information that the column names or the right-side of the YAML provides. Type of information means the structure of information in the column :-
 
-1. single :- Denotes just one value that is stringified. It is made into a string so that it can take a comment (#) as imput as well.
+1. single :- Denotes just one value that is stringified. It is made into a string so that it can take a comment (#) as input as well.
 2. list :- Denotes an array. In that Array every single element is stringified. The list elements are those which are preceded by a dash (-).
 3. multi-line :- Denotes a multi-line line element. The element is broken into two seperate lines at the position of it's first comma (,) . At the moment it is just used for address.
 4. instance :- Denotes an instance of an element. It is the an indented block in the YAML format.
