@@ -6,7 +6,7 @@ Solr indexes hosted on the cloud for various Blacklight applications and the Cam
 
 Used currently for hosting only test instances of cloud-based Rails applications.
 
-### Bonsai
+### Heroku -- Bonsai
 
 The one production purposed application we have is the Bonsai plugin for ElasticSearch which allows us to cloud-host the ElasticSearch index for the Room Reservation application.
 
