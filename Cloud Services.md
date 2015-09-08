@@ -1,3 +1,7 @@
+## GitHub
+
+Source control for all NYU Libraries code.
+
 ## WebSolr
 
 Solr indexes hosted on the cloud for various Blacklight applications and the Campus Media custom solr instance.
